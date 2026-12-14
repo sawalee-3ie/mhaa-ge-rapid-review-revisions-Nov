@@ -1,0 +1,75 @@
+{
+  "_note": "Tracker #81 and its follow-up, redone on Sanghwa's v19 as of 3 Dec 2026 (commit 85ee43a; Section 4.1 moved into the Discussion, so effectiveness is now Section 4.1). Replaces the earlier v20/v21, which were built on the older v19 (now v18.5). Approved by SP.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v20.docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 81,
+     "find": "Among the 60 records reporting a primary effect estimate, the median absolute effect magnitude was 0.47 (interquartile range roughly 0.35 to 0.70), mostly from single-arm and within-group results.",
+     "with": "We report effect estimates separately by type, because they answer different questions. Of the 61 records reporting an effect estimate for a primary mental health outcome, 22 were meta-analyses reporting their own pooled estimate, 14 were comparative primary studies, and 13 were single-group studies; 11 reviews and commentaries only cited estimates from other studies and are not counted again, and one reported an association between app use and outcomes."},
+
+    {"op": "insert_paragraph", "tracker": 81,
+     "after": "Effectiveness: We report effect estimates separately by type",
+     "ppr_from": "Durability: 44 records reported effect trajectories", "ilvl": 1,
+     "label": "Meta-analyses:",
+     "text": "Pooled estimates for mental health outcomes ranged from 0.18 (wellbeing) to 0.74 (depression), with a median of 0.35 across 21 meta-analyses; a further meta-analysis pooled ratings of chatbot empathy rather than a mental health outcome (Howcroft et al. 2025). These syntheses draw largely on multi-session interventions in adult and college samples, and many include the same primary trials."},
+
+    {"op": "insert_paragraph", "tracker": 81,
+     "after": "Meta-analyses: Pooled estimates for mental health outcomes",
+     "ppr_from": "Durability: 44 records reported effect trajectories", "ilvl": 1,
+     "label": "Comparative primary studies:",
+     "text": "Eight reported a standardized between-group effect, with a median of 0.49 (range 0.04 to 0.68), for example d = 0.51 at one week for XiaoE (He et al. 2022) and d = 0.44 against an information-only control (Fitzpatrick et al. 2017). The other six reported unstandardized differences, interaction terms or null results. These are small trials, so their estimates are less precise than the pooled ones."},
+
+    {"op": "insert_paragraph", "tracker": 81,
+     "after": "Comparative primary studies: Eight reported a standardized between-group effect",
+     "ppr_from": "Durability: 44 records reported effect trajectories", "ilvl": 1,
+     "label": "Single-group studies:",
+     "text": "Thirteen reported change within the intervention group only; the six that gave a standardized estimate ranged from 0.31 to 2.19. These show whether scores changed over time but cannot separate the intervention's effect from natural recovery, regression to the mean or repeated testing, so they are not evidence of effect size."},
+
+    {"op": "replace", "tracker": 81,
+     "find": "The median 0.47 across 60 records is mostly within-group and not a between-group benchmark.",
+     "with": "Between-group effects from comparative primary studies had a median of 0.49 across eight small, mostly multi-session trials (Section 4.1), so they are not a benchmark for a single-session intervention."},
+
+    {"op": "replace", "tracker": 81,
+     "find": "Effect estimates mix within-group and between-group results and mix populations, comparators, and follow-up windows.",
+     "with": "Within each type of effect estimate, results still mix populations, comparators and follow-up windows."},
+
+    {"op": "replace", "tracker": 81,
+     "find": "These are effects from studies that report at different timepoints. Studies from the pooled and primary trials",
+     "with": "Effects from sources that report the same outcome at more than one timepoint. Rows from meta-analyses show pooled effects; rows from single trials (He et al. 2022; Cheng and Ng 2026) show between-group effects."},
+
+    {"op": "replace_image", "tracker": 81,
+     "caption": "Figure 4: Effects of comparable digital mental health interventions", "occurrence": 2,
+     "_occurrence_note": "occurrence 1 is the entry in the list of figures",
+     "file": "tools/figures/figure4_effects_v21.png"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "Figure 4 presents one row per synthesis and outcome, covering the meta-analyses, systematic and umbrella reviews, and the review of reviews that report a pooled or summary effect.",
+     "with": "Figure 4 shows pooled or summary effects from the meta-analyses, systematic and umbrella reviews and the review of reviews in Panel A, one row per synthesis and timepoint, and between-group effects from primary trials included in the review in Panel B."},
+
+    {"op": "replace", "tracker": 81,
+     "find": "between 0.18 and 0.68",
+     "context": "pooled Hedges’ g between 0.18 and 0.68",
+     "with": "mostly between 0.26 and 0.70"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "g = 0.18 and g = 0.68",
+     "context": "short-lived, clustering between g = 0.18 and g = 0.68",
+     "with": "g = 0.26 and g = 0.70"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "g = 0.18 and g = 0.68",
+     "context": "psychological distress clustering between g = 0.18 and g = 0.68",
+     "with": "g = 0.26 and g = 0.70"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "ranging from g = 0.18 to g = 0.68",
+     "context": "with pooled estimates ranging from g = 0.18 to g = 0.68",
+     "with": "mostly between g = 0.26 and g = 0.70"},
+
+    {"op": "reply", "tracker": 81,
+     "thread": "Could the effectiveness findings be more clearly separated by study design",
+     "text": "Effectiveness in 4.1 is now reported separately for meta-analyses, comparative primary studies and single-group studies, each with its own count and range. (#81)"}
+  ]
+}

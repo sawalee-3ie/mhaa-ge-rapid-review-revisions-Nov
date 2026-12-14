@@ -743,7 +743,7 @@ def main():
     args = ap.parse_args()
 
     plan_path = Path(args.plan)
-    plan = json.loads(plan_path.read_text(encoding="utf-8"))
+    plan = json.loads(plan_path.read_text(encoding="utf-8-sig"))   # -sig: PowerShell adds a BOM
     src = resolve_repo_path(args.source or plan.get("source") or fail("no source given"))
     out = resolve_repo_path(args.out or plan.get("output") or next_version_path(src))
     if out.exists() and not args.dry_run:

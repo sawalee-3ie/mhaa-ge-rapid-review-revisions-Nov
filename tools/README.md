@@ -17,6 +17,8 @@ from the repo folder.
    This prints each paragraph before and after, then runs the checks. Nothing is saved.
 3. Run it without `--dry-run`. It saves the **next version** (v19 → v20) next to the source.
    The source is never changed, and an existing file is never overwritten.
+   **Current convention (SL, 29 Nov): the report stays named v19.** After checking the
+   new file in Word, copy it over v19 and delete the new file; git keeps the previous v19.
 4. Open the new version in Word, check the edits, and make any hand edits there.
 5. Record the outcome with `sync_tracker.py`, update the README's file table, then commit.
 

@@ -293,7 +293,8 @@ class Responses:
                     out.append(int(m.group(1)))
         return out
 
-    def update_counts(self, report_version):
+    def update_counts(self, report_version, status_counts=None):
+        """status_counts: {'Held': n, 'partly': n} for Part A headings that give the breakdown."""
         kids = self.kids()
         for letter in ("A", "B"):
             h = self.part_heading(letter)
@@ -301,7 +302,10 @@ class Responses:
             i_end = next((i for i in range(i0 + 1, len(kids)) if is_heading(kids[i], ("Heading1",))), len(kids))
             count = sum(1 for el in kids[i0 + 1: i_end] if is_heading(el, ("Heading3",)))
             old = visible_text(h)
-            new = re.sub(r"\(\d+ items\)", f"({count} items)", old)
+            new = re.sub(r"\(\d+ items", f"({count} items", old)
+            if status_counts and letter == "A":   # e.g. "(51 items: 38 Held and 13 partly Applied)"
+                new = re.sub(r"\d+ Held and \d+ partly",
+                             f"{status_counts['Held']} Held and {status_counts['partly']} partly", new)
             if report_version:
                 new = re.sub(r"\(v\d+\)", f"({report_version})", new)
             if new != old:
@@ -347,7 +351,7 @@ def main():
         DOCX_PATH = Path(args.docx).resolve()
 
     if args.plan:
-        items = json.loads(Path(args.plan).read_text(encoding="utf-8"))
+        items = json.loads(Path(args.plan).read_text(encoding="utf-8-sig"))   # -sig: PowerShell adds a BOM
     elif args.item and args.status:
         items = [{"item": args.item, "status": args.status, "notes_mode": args.notes_mode}]
         if args.final is not None:
@@ -373,7 +377,11 @@ def main():
     doc = Responses(pkg, log)
     for it in items:
         doc.update(it, args.date or today_label())
-    doc.update_counts(args.report_version)
+    all_rows = list(new_rows.values())
+    pending = [r for r in all_rows if r["Part"].startswith("A")]
+    doc.update_counts(args.report_version,
+                      {"Held": sum(r["Status"].startswith("Held") for r in pending),
+                       "partly": sum("partly" in r["Status"] for r in pending)})
     docx_bytes = pkg.to_bytes()
 
     print("\n".join(log))
