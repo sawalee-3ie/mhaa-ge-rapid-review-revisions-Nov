@@ -1,0 +1,62 @@
+﻿record_id,estimate_type_class,abs_standardized_value,outcome_note,source
+2HV2GVAT,S,0.28,"distress, youth 10-24",Li et al. 2025
+2XH5HFH9,B,0.51,"depression PHQ-9, 1 wk",He et al. 2022 (XiaoE)
+377BHQCQ,B,0.04,"substance use, 8 wk, ns",Prochaska et al. (W-SUD)
+3C7P3Q3D,C,,cites MA range -0.46 to -0.10,Wu et al. 2026 SR
+3KU3EF5S,S,0.74,depression,Humayun et al. 2025
+4YX6ENHY,S,0.35,"quality of life, cancer care",Jiang et al. 2025
+5DBWEXIN,S,0.46,depression,Leung et al. 2026
+6283I4FE,C,,cites Mello trial d=0.50,Cross et al. narrative
+66DDVZZC,S,0.26,"depression, 8 wk",Zhong et al. 2024
+6PYA29UE,W,0.31,"self-efficacy, same day",Hopman et al. 2026
+6Q8ILN8X,C,,cites 2024 MA -0.26,Kaur et al. 2026 perspective
+6XA9SS8X,B,0.47,"depression PHQ-9 vs control, 3 wk",Kuta et al. 2026
+7VNDYCAU,W,1.0,child externalizing (CBCL),Rivera-Cepeda et al. 2026
+7YJYAYL3,W,2.19,"stress mindset, 1 wk",WhatsApp rule-based CA pilot (n=14)
+8I7Q7PR5,S,0.55,depression,Gong et al. 2026
+8KH6BSUU,B,0.44,depression PHQ-9 vs info control,Fitzpatrick et al. 2017
+8MMZ8CAH,Bx,,PROMIS depression -4.8 pts vs usual care (cohort),Leo et al. 2022
+9GKQXL2P,S,0.31,depression,Sohn et al. 2026
+9U5BYY5U,S,0.68,mixed health outcomes,Gkintoni and Vantarakis 2026
+A4C7CN6S,S,0.35,"mental distress, 15-39 y",Feng et al. 2025
+AL74E9FJ,Wx,,single-item anxiety 5.1->4.3,Ludin et al. 2022
+ASS6IT6V,S,0.28,depression (apps),Linardon et al. 2024
+BBFTECQR,S,0.54,depression,Lim et al. 2022
+BZMQC5LC,B,0.68,depression PHQ-9 (from power calculation),Fulmer et al. 2018 (Tess)
+C852VJU5,Wx,,"PHQ-4, Wilcoxon r=0.47",Mauriello et al.
+CKT5QZSZ,B,0.37,"depression PHQ-9, 1 month",Cheng and Ng 2026
+CQNUWVPX,B,0.53,wellbeing (guided LLM vs control),Zhang 2025
+D6S3TBS9,Wx,,PSS t-test ns,Dechant et al. 2025
+DYE6GFYY,S,0.3,anxiety,Kim 2024
+EBZUW4D9,S,0.35,depression,Yildiz and Yildiz 2026
+EQHS9APW,S,0.7,distress,Li et al. 2023
+F5C3FFH4,Bx,,BDI/GAD-7 raw mean difference,Bui et al. 2024
+F7N3QNRA,C,,cites MA g=0.39,Rezaei et al. 2026 SR
+G8YPKSF6,B,0.5,"anxiety GAD-7, 8 wk",Klos 2021
+GQ58684V,C,,cites single session 0.74,Cheung et al. 2026 narrative
+HLTYB6EM,S,0.464,depression/anxiety,Yang et al.
+HWPKAMP3,C,,cites MA g=0.61,Abu-Mahfouz et al. 2026 scoping
+I9KJZNDB,S*,0.87,"empathy ratings, NOT a mental health outcome",Howcroft et al. 2025
+IGTML2HP,C,,cites Li 2023 g=0.70,Linardon 2025 narrative
+JKN2NHGF,S,0.36,depression,Hang et al. 2026
+JZCYU2JA,Bx,,"WHO-5, group x time eta2=.000 (null)",GPT-4o relationship chatbot RCT
+K5TTZF6S,S,0.283,depression,Du et al. 2025
+LNR5GJCE,C,,cites Fitzpatrick d=0.44,Im and Woo 2025 narrative
+M7MG77Z2,W,0.36,"depression PHQ-A, ns",Escobar-Viera et al. 2023
+MIY2688W,C,,cites high vs low users 0.63,Dehbozorgi et al. SR
+QGK7NR4W,C,,cites Heinz Therabot d=0.845,Shankar et al. 2026 SR
+QJ7PRDFY,Wx,,PHQ-8 time effect eta2=.05,Six et al. 2025
+R83B5MNS,Wx,,BDI-II/STAI t-test ns,Yeh et al. 2025
+S542G5HN,Bx,,PHQ-8 -0.67 pts vs CBT group (noninferior),Gleason et al.
+SJPZUS4X,S,0.46,depression (ns),Huang et al. 2026
+TYHSDU6M,S,0.55,depression,Abd-Alrazaq et al. 2020
+TZZSE43E,W,1.6,"anxiety GAD-7 change, per-protocol (external comparator not used)",Palmer et al.
+UVFLEFBQ,Wx,,BSRS-5 -2.43 pts,Kuo et al.
+VSNPK53Q,Wx,,mood score U test,Rathnayaka et al. 2022
+VZINW9IA,S,0.29,depression,He et al. 2023
+WDKTMUZR,S,0.18,"wellbeing, youth 12-20",Rodriguez-Rivas et al. 2025
+WDWDR435,O,,app usage vs self-reflection score,Tang 2024 thesis
+XAW87CRA,C,,cites Therabot % reduction,Yoon et al. 2025 narrative
+XLU8456C,W,0.32,"depression PHQ-8, 2 wk",Graupensperger et al. 2026
+ZVGF6FKL,Bx,,SWEMWBS beta 0.01/0.04 (null),Ehrlich et al. 2024
+ESSIRCT1,Bx,,EDE-Q group x time eta2=0.09; within d=0.40,Sharp et al. 2025a

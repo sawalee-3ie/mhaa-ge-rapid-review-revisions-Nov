@@ -1,0 +1,46 @@
+{
+  "_note": "Follow-up to tracker #81, approved by SP on 30 Nov 2026: Figure 4 redrawn without two Panel B rows that are not between-group effects from included primary trials; Figure 4 description covers both panels; pooled range for depression and distress corrected from 0.18-0.68 to 0.26-0.70 in five places (0.18 was a wellbeing estimate; Li et al. 2023 reports 0.70 for distress).",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v20.docx",
+  "output": null,
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace_image", "tracker": 81,
+     "caption": "Figure 4: Effects of comparable digital mental health interventions", "occurrence": 2,
+     "_occurrence_note": "occurrence 1 is the entry in the list of figures",
+     "file": "tools/figures/figure4_effects_v21.png"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "Figure 4 presents one row per synthesis and outcome, covering the meta-analyses, systematic and umbrella reviews, and the review of reviews that report a pooled or summary effect.",
+     "with": "Figure 4 shows pooled or summary effects from the meta-analyses, systematic and umbrella reviews and the review of reviews in Panel A, one row per synthesis and timepoint, and between-group effects from primary trials included in the review in Panel B."},
+
+    {"op": "replace", "tracker": 81,
+     "find": "ranged from 0.18 to 0.74, with a median of 0.35 across 21 meta-analyses (Figure 4)",
+     "with": "ranged from 0.18 (wellbeing) to 0.74 (depression), with a median of 0.35 across 21 meta-analyses"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "between 0.18 and 0.68",
+     "context": "pooled Hedges’ g between 0.18 and 0.68",
+     "with": "mostly between 0.26 and 0.70"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "g = 0.18 and g = 0.68",
+     "context": "short-lived, clustering between g = 0.18 and g = 0.68",
+     "with": "g = 0.26 and g = 0.70"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "between g = 0.18 and g = 0.68",
+     "context": "with pooled estimates between g = 0.18 and g = 0.68",
+     "with": "mostly between g = 0.26 and g = 0.70"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "g = 0.18 and g = 0.68",
+     "context": "psychological distress clustering between g = 0.18 and g = 0.68",
+     "with": "g = 0.26 and g = 0.70"},
+
+    {"op": "replace", "tracker": 81,
+     "find": "ranging from g = 0.18 to g = 0.68",
+     "context": "with pooled estimates ranging from g = 0.18 to g = 0.68",
+     "with": "mostly between g = 0.26 and g = 0.70"}
+  ]
+}

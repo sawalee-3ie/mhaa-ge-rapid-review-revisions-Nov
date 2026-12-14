@@ -1,0 +1,28 @@
+{
+  "_note": "Example only: the <...> placeholders will not match, so running this as-is changes nothing. Copy it, fill in exact report text, run with --dry-run first.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": null,
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 0,
+     "find": "<words to replace>", "with": "<new words>",
+     "context": "<a longer phrase from the same paragraph that contains the words to replace>"},
+
+    {"op": "insert", "tracker": 0,
+     "anchor": "<existing words>", "position": "after", "text": " <words to add, with a leading space>"},
+
+    {"op": "delete", "tracker": 0,
+     "find": "<words to delete>", "context": "<longer phrase containing them>"},
+
+    {"op": "insert_paragraph", "tracker": 0,
+     "after": "<text from the paragraph the new one should follow>",
+     "text": "<new paragraph text>", "style": null, "keep_numbering": true},
+
+    {"op": "reply", "tracker": 0,
+     "thread": "<a few words from the reviewer's comment>",
+     "text": "<How the comment was addressed, one or two sentences.> (#0)"},
+
+    {"op": "resolve", "thread": "<a few words from the reviewer's comment>"}
+  ]
+}

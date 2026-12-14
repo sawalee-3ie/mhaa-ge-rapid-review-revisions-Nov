@@ -3,3 +3,6 @@
 
 # Word/Excel temporary lock files
 ~$*
+
+# Python cache (tools/)
+__pycache__/
