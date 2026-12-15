@@ -1,0 +1,8 @@
+[
+  {"item": 47, "status": "Applied", "notes_mode": "append",
+   "notes": "15 Dec (SP decision, Option A; tracked in v19, tools/plans/v19_tracker47_50.json): coloured column kept and relabelled 'Evidence signal (G/A/R)'; legend rewritten without 'lock' (provisional starting positions, no quality appraisal or certainty rating, each position a design hypothesis to test; green consistent, amber limited or indirect, red not sufficient); age-band cell notes that Girl Effect set the band. Ratings not changed (7 amber, 1 red). Reply in the thread.",
+   "final_response": "We kept the coloured column and relabelled it 'Evidence signal'. The legend no longer refers to locking decisions. It now says that the review did not appraise study quality or rate certainty, so each position is a provisional design hypothesis to test in co-design and in the pilot. The age-band row now says that Girl Effect set this band."},
+  {"item": 50, "status": "Applied", "notes_mode": "append",
+   "notes": "15 Dec (SP decision, with #47; tracked in v19, tools/plans/v19_tracker47_50.json): safeguarding row now lists the layers (risk detection, deterministic crisis response, human review and referral) and says the red rating applies to the referral destinations, which the evidence does not name for South Africa. Legend now defines red as insufficient evidence, decision open. Reply in the thread.",
+   "final_response": "The red rating applies to the referral destinations. The evidence describes the layers of a safety stack but names no referral model for South Africa. The safeguarding row and the legend now say this, and the legend no longer refers to locking decisions."}
+]

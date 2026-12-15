@@ -1,0 +1,32 @@
+{
+  "_note": "Trackers #47 (Sharp Admin) and #50 (Isabelle): Table 1 coloured column kept and relabelled as the evidence signal (SP, 15 Dec 2026); legend rewritten without 'lock'; safeguarding row explains the red rating (referral destinations); age-band row marked as a Girl Effect decision. Ratings unchanged (7 amber, 1 red; colours are drawn shapes). New text in ASD-STE100 style. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #47 #50).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 47,
+     "find": "The traffic-light column signals whether the evidence appears sufficient to lock the decision now (Green), to lock provisionally and verify in pilot (Amber), or to keep open (Red).",
+     "with": "Table 1 gives provisional starting positions. These positions are not established conclusions. This review did not appraise study quality or rate the certainty of the evidence. Therefore, the evidence does not settle any position, and each position is a design hypothesis to test in co-design and in the pilot. The coloured column shows the strength of the evidence signal for each position. Green means that the signal is consistent across streams. Amber means that the signal is limited or indirect. Red means that the evidence is not sufficient, and the decision stays open."},
+
+    {"op": "replace", "tracker": 47,
+     "find": "Readiness (G/A/R)",
+     "with": "Evidence signal (G/A/R)"},
+
+    {"op": "replace", "tracker": 50,
+     "find": "Layered stack with locally mapped referral destinations, audited end to end before launch",
+     "with": "Layered stack (risk detection, deterministic crisis response, human review and referral), audited end to end before launch. The evidence names no referral destinations for South Africa. Map them locally. The red rating applies to this part."},
+
+    {"op": "insert", "tracker": 47,
+     "anchor": "18 to 24", "occurrence": 6, "position": "after",
+     "text": ". Girl Effect set this age band. It is not a position from the evidence."},
+
+    {"op": "reply", "tracker": 47,
+     "thread": "Given that the review did not undertake formal critical appraisal",
+     "text": "The legend no longer refers to locking decisions. The coloured column now shows the strength of the evidence signal for each provisional design hypothesis. (#47)"},
+
+    {"op": "reply", "tracker": 50,
+     "thread": "why is this 'red'",
+     "text": "The red rating applies to the referral destinations. The evidence names no referral model for South Africa. The row and the legend now say this. (#50)"}
+  ]
+}
