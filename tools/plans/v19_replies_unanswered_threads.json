@@ -1,0 +1,21 @@
+{
+  "_note": "Replies (SP, 15 Dec 2026) in six reviewer threads whose tracker items were already Applied but whose own thread had no reply. Approved by SP. Text checked against current v19: #7 (abstract no longer names Girl Effect, #164; 1.2 commissioning sentence; funding statement), #18 (completion wording in abstract, executive summary, 4.1), #20 (Holly's suggested Conclusions wording now opens the abstract Conclusions), #124 (executive summary wording, Tessa account in 4.4), #57 (1.1 uses Holly's wording). No report text changed.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with replies).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "reply", "tracker": 7, "thread": "Explain who is Girl Effect?",
+     "text": "The abstract no longer names Girl Effect, as Girl Effect asked. Section 1.2 states that Girl Effect commissioned the review, and 'About this report' gives the funding statement. (#7)"},
+    {"op": "reply", "tracker": 18, "thread": "Agree with Isabelle's comment",
+     "text": "Agreed. The abstract, executive summary and Section 4.1 now say 'completion of intervention sessions' and state that definitions differed between studies. (#18)"},
+    {"op": "reply", "tracker": 20, "thread": "show potential for providing accessible support to young adults",
+     "text": "The abstract Conclusions now open with your suggested wording, with 'young people' in place of 'young adults'. The abstract does not name MHAA. (#20)"},
+    {"op": "reply", "tracker": 124, "thread": "I'm assuming this means Tessa",
+     "text": "Agreed. The executive summary no longer says that a rule-based chatbot failed. Section 4.4 now gives the Tessa account from Sharp et al. 2023, including its AI component. (#124)"},
+    {"op": "reply", "tracker": 124, "thread": "for it to be wrong as rule based",
+     "text": "Agreed. The executive summary no longer says that a rule-based chatbot failed. Section 4.4 describes the Tessa case. (#124)"},
+    {"op": "reply", "tracker": 57, "thread": "Existing reviews suggest that evidence on digital and AI-enabled mental health interventions is disproportionately drawn",
+     "text": "We used your suggested wording in Section 1.1 and kept the supporting citation. (#57)"}
+  ]
+}
