@@ -1,0 +1,5 @@
+[
+  {"item": 7, "status": "Applied", "notes_mode": "append",
+   "notes": "15 Dec (SP): final response changed to match v19 and the thread reply. The earlier response said a one-line description of Girl Effect was added; v19 has none, because the abstract no longer names Girl Effect (#164) and 1.2 only states that Girl Effect commissioned the review. Reply posted in Karina's thread (tools/plans/v19_replies_unanswered_threads.json).",
+   "final_response": "The abstract no longer names Girl Effect, as Girl Effect asked. Section 1.2 states that Girl Effect commissioned the review, and 'About this report' gives the funding statement."}
+]
