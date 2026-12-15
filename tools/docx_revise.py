@@ -436,7 +436,15 @@ class Reviser:
                 self.my_para_marks.add(pm.get(WID))
                 prpr.append(pm)
                 ins = self.make_ins(text, src_run)
-                self._set_bold(ins.find(R), is_header)
+                run = ins.find(R)
+                self._set_bold(run, is_header)
+                if not is_header:                   # override table-style bold (e.g. first column)
+                    rpr = run.find(RPR)
+                    pos = sum(1 for c in rpr if c.tag in (q("w:rStyle"), q("w:rFonts")))
+                    for tag in ("w:bCs", "w:b"):
+                        off = etree.Element(q(tag))
+                        off.set(q("w:val"), "0")
+                        rpr.insert(pos, off)
                 p.append(ins)
         self.place_table_after(anchor, tbl)
         self.log(e, f"(new table after: ...{self.ptext(anchor)[:100]}...)",

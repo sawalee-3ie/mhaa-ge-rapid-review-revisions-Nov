@@ -1,0 +1,45 @@
+{
+  "_note": "#93 (Holly): SP 15 Dec 2026 approved all three boxes from drafts/tracker93_example_boxes.md. Each box is a tracked one-column table (shaded bold label row, text row, 'Why it matters' row), copying the 3.2 table style. Box 1 after the 4.1 uptake paragraph (Fujita et al. 2024), Box 2 after the 4.1 durability paragraph (He et al. 2022), Box 3 after the 4.2 paragraph on South African and Kenyan users (Humphries et al. 2026). Facts from the v6 extraction; PDFs not checked. ASD-STE100 style.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #93).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert_table", "tracker": 93,
+     "after": "The trial closed with 3% consent and zero starts (Fujita et al. 2024).",
+     "format_from": "Interpretive note",
+     "widths": [9666],
+     "header_fill": "D9E2F3",
+     "header": ["Illustrative example 1. When uptake fails (chosen to show that uptake can fail before an intervention starts; not representative of the evidence base)"],
+     "rows": [
+       ["Fujita et al. (2024) planned a randomized trial in Japan of an AI chatbot for adolescents aged 12 to 18 on psychiatric waiting lists. The chatbot delivered Acceptance and Commitment Therapy in eight weekly sessions of 20 to 30 minutes. The comparison group received a website with general mental health information. Of 96 young people invited, 8 showed interest and 3 (3.1%) gave consent. None started the intervention, and the trial closed with no data to analyse. The authors suggested several reasons: families preferred in-person care, the protocol was complex, and some families had privacy concerns about the voice and handwriting recordings. Scheduled online sessions were also a burden for socially anxious young people."],
+       ["Why it matters: recruitment route, consent steps and data collection can stop a trial before the intervention is tested. Enrolment and data requests should be as light as the evaluation allows."]
+     ]},
+
+    {"op": "insert_table", "tracker": 93,
+     "after": "Durability: 44 records reported effect trajectories.",
+     "format_from": "Interpretive note",
+     "widths": [9666],
+     "header_fill": "D9E2F3",
+     "header": ["Illustrative example 2. What a typical effect looks like over time (chosen to show how an effect can fall within one trial; not representative of the evidence base)"],
+     "rows": [
+       ["He et al. (2022) ran a three-arm randomized trial in China with 148 young adults (mean age 18.8 years) who had depressive symptoms during the COVID-19 pandemic. XiaoE, a CBT chatbot delivered through WeChat, gave one module a day for seven days. One comparison group read an e-book about depression. The other used a general chatbot for small talk on matched daily topics. On the PHQ-9, the between-group effect was d = 0.51 at one week and d = 0.31 at one month. Drop-out was 10% with XiaoE and 37% in the comparison groups. The most common complaint was inflexible or repetitive content."],
+       ["Why it matters: even in a well-run trial with active comparison groups, the effect fell by about 40% within a month. This trial delivered seven daily sessions, so it is not direct evidence for a single session."]
+     ]},
+
+    {"op": "insert_table", "tracker": 93,
+     "after": "South African users preferred a simpler chatbot that addressed one issue at a time",
+     "format_from": "Interpretive note",
+     "widths": [9666],
+     "header_fill": "D9E2F3",
+     "header": ["Illustrative example 3. The closest match to the review question (chosen to show the one South African study of a generative AI chatbot; not representative of the evidence base)"],
+     "rows": [
+       ["Humphries et al. (2026) studied a multi-agent chatbot built on GPT-4-turbo and delivered through Telegram. Participants were 44 men who have sex with men and transgender women, aged 18 to 29, at an HIV clinic in Pietermaritzburg, KwaZulu-Natal. Each participant used the chatbot for one session of 20 to 30 minutes. The session was based on the introductory module of a problem-solving counselling approach, and a facilitator was present. Participants valued privacy, convenience, anonymity and the absence of judgement. They were frustrated by slow and repetitive replies and by several questions at once. Some participants found it difficult to express themselves in English."],
+       ["Why it matters: this study matches the review question most closely (generative AI, one brief session, South Africa, young adults). However, it measured acceptability only, in one specific population, with a facilitator present. It does not show effects on mental health."]
+     ]},
+
+    {"op": "reply", "tracker": 93,
+     "thread": "brief illustrative examples/case studies",
+     "text": "Sections 4.1 and 4.2 now include three short illustrative examples, each labelled as not representative of the evidence base. (#93)"}
+  ]
+}
