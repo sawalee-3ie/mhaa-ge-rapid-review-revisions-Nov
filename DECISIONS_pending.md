@@ -14,6 +14,10 @@ for you to choose from. 20 items remain open (13 Held, 7 Applied - partly).
 (12 Held, 7 Applied - partly). Still for you in Group 1: #145 (4.1 table, count
 corrections) and #164.
 
+**Update 4, 15 Dec:** #145 done: 4.1 table of the 14 comparative studies added. 18 items
+remain open (12 Held, 6 Applied - partly). The six 4.1 count corrections are now README
+open point 8. Still for you in Group 1: #164.
+
 This file lists the tracker items that were open on 15 Dec (originally 27),
 grouped by who has to act. Each entry gives what is still open, what I checked, the
 options, and a recommendation. Tracker numbers are as in
