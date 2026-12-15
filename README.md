@@ -117,6 +117,9 @@ Section numbers below use the new numbering (4.1–4.7) unless an entry says oth
 
 ## Open points to check before finalising
 
+The 27 open tracker items (15 Dec), with options and recommendations, are in
+`DECISIONS_pending.md`.
+
 1. **Screening details (#60):** the run length used as the stopping rule; whether any of the 200 QA records were included; whether the protocol planned recall-based stopping (if so, the stopping rule is a deviation to state in 2.3); the EPPI export totals 1,848 (1,150 + 405 + 293) vs 1,846 in the report.
 2. **South Africa scene-setting in 1.1:** cited paragraph added 30 Nov (treatment gap; young people's burden). Still possible: a language sentence (Census 2022 home languages: isiZulu 24.4%, isiXhosa 16.3%, English about 8.7%; Statistics South Africa 2025, *Cultural Dynamics in South Africa*, Report 03-01-84), once that report is in `Dataset/` and the figures are checked.
 3. **WHO 1986:** confirm on WHO IRIS that Technical Report Series 731 defines young people as 10–24 and adolescents as 10–19.
