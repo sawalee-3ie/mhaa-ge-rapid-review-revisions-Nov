@@ -1,6 +1,11 @@
 # Pending items: decisions needed (15 Dec 2026)
 
-This file lists the 27 tracker items that are still open (19 Held, 8 Applied - partly),
+**Update, 15 Dec (later):** #68, #99, #132, #139, #108 and #151 were applied with option A
+(tracked in v19; see README). Their entries below are kept for the record and marked DONE.
+21 items remain open (15 Held, 6 Applied - partly). Still for you in Group 1: #93, #145, #164.
+#166 now has a PDF check (Group 4).
+
+This file lists the tracker items that were open on 15 Dec (originally 27),
 grouped by who has to act. Each entry gives what is still open, what I checked, the
 options, and a recommendation. Tracker numbers are as in
 `Report-revision/RR_tracked_revision_log_Nov-24-2026.csv`. Full reviewer comments and
@@ -14,7 +19,7 @@ and the final response in both trackers.
 
 | Group | Items | Who acts |
 |---|---|---|
-| 1. You can decide now | #68, #99, #132, #139, #108, #48/#151 wording, #93, #145, #164 | SP |
+| 1. You can decide now | #93, #145, #164 (DONE: #68, #99, #132, #139, #108, #151) | SP |
 | 2. Girl Effect or evaluation team | #9, #45, #96, #115, #116, #134, #140, #144, #152, #157 | GE / evaluation team (you send the questions) |
 | 3. Source PDFs needed | #111, #138, #150, #147, #52 | SP or SL (PDF access) |
 | 4. SL or EPPI-Reviewer | #60, #166 | SL |
@@ -23,7 +28,7 @@ and the final response in both trackers.
 
 ## 1. Items you can decide now
 
-### #68 (Sharp Admin, low): the minimal quality flag
+### #68 (Sharp Admin, low): the minimal quality flag (DONE 15 Dec, option A)
 - **Still open:** whether to mention the protocol's "minimal quality flag" in 2.4. The rest of #68 is done (rationale sentence, 1.4 aligned).
 - **Checked:** the flag WAS extracted. Field base.15 ("Minimal quality flag", Annex A) rates the 320 records: high 29, moderate 230, low 5, not appraisable 37, blank 19. The report text does not use it anywhere.
 - **Options:**
@@ -31,21 +36,21 @@ and the final response in both trackers.
   - **B.** Say nothing. Close as Applied with a note that the flag is in Annex A only.
 - **Why A:** Annex A already lists the field, so a reader can see it was collected. Saying it was not used avoids the impression of a hidden appraisal.
 
-### #99 (Sharp Admin): make the "human backstop" point stronger
+### #99 (Sharp Admin): make the "human backstop" point stronger (DONE 15 Dec, option A)
 - **Checked:** Jabir et al. 2024 (included; extraction field 1a.6) reports that "stand-alone CA interventions without human support" were associated with higher attrition. This supports the reviewer's point. The 4.1 text still says "make the human backstop visible".
 - **Options:**
   - **A (recommended).** In 4.1 Implications, replace "make the human backstop visible" with "make human support visible and reachable within the tool (a blended design), because stand-alone chatbots without human support had higher attrition (Jabir et al. 2024)". Add the same point to the 5.3 implications. Status: Applied.
   - **B.** Keep the current wording and reply only.
 - **Note:** the claim "users preferred the tool as an adjunct" in the draft is not in the Jabir extraction, so I left it out.
 
-### #132 (Isabelle, low): Prochaska detector "98% accuracy" vs "97%/99%"
+### #132 (Isabelle, low): Prochaska detector "98% accuracy" vs "97%/99%" (DONE 15 Dec, option A)
 - **Checked:** the source says "98% accuracy (sensitivity=97 and specificity=99; Woebot Health, unpublished data, September 2020)". Both figures are correct. The report uses "98 percent accuracy" in 4.5 (twice) and "97% sensitivity and 99% specificity" in 4.4 and Table 4.
 - **Options:**
   - **A (recommended).** Use one wording everywhere: "98% accuracy (97% sensitivity, 99% specificity), from unpublished company data". Status: Applied (reply: the figures are consistent; we now give both and note the source).
   - **B.** Use only "97% sensitivity and 99% specificity" everywhere.
 - **Why A:** the "unpublished company data" caveat matters if GE uses this as a safeguarding benchmark.
 
-### #139 (Amalia, low): define rate-limiting and age-gating; Stephens year
+### #139 (Amalia, low): define rate-limiting and age-gating; Stephens year (DONE 15 Dec, option A)
 - **Checked:**
   - Greer et al. 2019 (Vivibot): users had one lesson a day and got an automated message to return the next day if they tried to continue. That is rate-limiting.
   - Stephens: users under 18 were redirected to depression resources. That is age-gating. Sanabria et al. 2023 restricted the study to ages 16–24 (inclusion criterion, not a product feature).
@@ -55,14 +60,14 @@ and the final response in both trackers.
   - **A (recommended).** Replace the 4.7 sentence with plain definitions: "Some products limited how much users could interact in a day (rate-limiting; Greer et al. 2019), or redirected users under a minimum age (age-gating; Stephens 2022). In our interpretation, these measures supplement crisis detection but cannot replace it." Drop Sanabria from this sentence. Use 2022 in text to match the reference list. Status: Applied.
   - **B.** As A, but keep Sanabria and use 2020 (and change the reference list).
 
-### #108 (Amalia): isiZulu "essential" in Humphries et al. 2026
+### #108 (Amalia): isiZulu "essential" in Humphries et al. 2026 (DONE 15 Dec, option A)
 - **Checked:** the extraction (1a.12, 1c.1) says interviews were held "in their preferred language (English or isiZulu)" and "multilingual capabilities were deemed essential, particularly for users more comfortable expressing themselves in local languages". Home languages are not reported in the extraction. The sample was men who have sex with men and transgender women at an HIV clinic in Pietermaritzburg, KwaZulu-Natal. The PDF is not in the repo, so "not reported" is not fully confirmed.
 - **The language position is already decided** (README Decisions, #156): evidence statements stay as the evidence found them.
 - **Options:**
   - **A (recommended).** In 4.3 Key findings, add after the Humphries clause: "The study was in KwaZulu-Natal, with participants recruited at an HIV clinic, and did not report participants' home languages. The preference may reflect this setting rather than young people across South Africa." Status: Applied, with a note to confirm "did not report" against the PDF.
   - **B.** Hold until the PDF is checked.
 
-### #48 and #151: "cognitive reframing" vs "cognitive restructuring"
+### #48 and #151: "cognitive reframing" vs "cognitive restructuring" (DONE 15 Dec, option A)
 - **Checked:** the executive summary uses "reframing" twice and "restructuring" once (in the definition); 5.1 uses "restructuring"; Table 4 (5.3) uses "reframing"; Annex A uses "restructuring".
 - **Options:**
   - **A (recommended).** Use "cognitive restructuring" (the CBT term, as in the definition and Annex A) everywhere. This is a wording fix only. It does not settle which skill MHAA uses (#152, Group 2).
@@ -133,6 +138,8 @@ These need an answer from outside 3ie. A short list of questions to send:
 Still to confirm from EPPI-Reviewer: the run length used as the stopping rule; whether any of the 200 QA records were included; whether the protocol's 95% recall stopping rule counts as a deviation (protocol v5, Appendix D, says it was pre-specified, so it is a deviation if not met); the export total 1,848 vs 1,846 in the report.
 
 ### #166: Zhang et al. 2025
+**PDF checked (15 Dec):** systematic review and meta-analysis of generative or hybrid AI chatbots (search to March 2025; 14-RCT meta-analysis, ES = 0.30, 95% CI 0.004 to 0.59, P = .047). It meets the 2.1 eligibility criteria, so it was probably missed. If it is added, the #16 sentence in 4.1 (the only generative AI-specific pooled estimates were not significant) must change. Options once EPPI is checked: **A.** add it as an included record, as for #162 (extraction, counts, Figure 4, #16 wording); **B.** cite it as context only in 5.1 and Limitations, as for the post-search papers (#165), and soften the #16 sentence.
+
 Check its screening decision in EPPI-Reviewer (excluded, unscreened among the 293, or a duplicate). If it was wrongly excluded, add it as was done for #162 and revisit the #16 wording.
 
 ---
