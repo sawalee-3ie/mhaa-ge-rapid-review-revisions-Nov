@@ -1,0 +1,51 @@
+{
+  "_note": "#145 (Holly) part 2: SP 15 Dec 2026 asked for the 4.1 comparative-studies table. The 14 comparative primary studies are the B and Bx records in Dataset/RQ1a_effect_estimates_by_type_tracker81.csv (8 standardized between-group, 6 other), grouped as in the 4.1 text (#16): 5 generative AI, 8 rule-based or hybrid, 1 architecture not reported (Ehrlich et al. 2024). Facts from the v6 extraction (base.2/4/5/6/7, 1b.4, 1b.13, 1a.1, 1a.3); PDFs not checked. Unnumbered table (table numbering is open point 8), placed after the 4.1 'Comparative primary studies' sub-bullet. ASD-STE100 style.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #145 table).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert", "tracker": 145,
+     "anchor": "These are small trials, so their estimates are less precise than the pooled ones.", "position": "after",
+     "text": " The table below lists all 14 studies."},
+
+    {"op": "insert_paragraph", "tracker": 145,
+     "after": "These are small trials, so their estimates are less precise than the pooled ones.",
+     "ppr_from": "Note: MA = Meta-analysis",
+     "keep_numbering": false,
+     "text": "Note: Facts are from the extraction. d = Cohen's d; ηp² = partial eta squared; BDI = Beck Depression Inventory; EDE-Q = Eating Disorder Examination Questionnaire; SWEMWBS = Short Warwick-Edinburgh Mental Wellbeing Scale; WHO-5 = WHO-5 Well-being Index. All studies are randomized trials except Leo et al. (2022), a non-randomized cohort. Supplementary file 1 gives the characteristics of all included records."},
+
+    {"op": "insert_paragraph", "tracker": 145,
+     "after": "These are small trials, so their estimates are less precise than the pooled ones.",
+     "ppr_from": "Table 2. Regional distribution of evidence by review question", "ppr_from_occurrence": 2,
+     "keep_numbering": false,
+     "text": "Comparative primary studies of chatbot effectiveness"},
+
+    {"op": "insert_table", "tracker": 145,
+     "after": "Comparative primary studies of chatbot effectiveness",
+     "format_from": "Interpretive note",
+     "widths": [1750, 1750, 2200, 1800, 2166],
+     "header_fill": "D9E2F3",
+     "header": ["Study and country", "Participants", "Chatbot and delivery", "Comparator", "Main result"],
+     "rows": [
+       ["Kuta et al. 2026 (Czechia and other countries)", "147 adults aged 20 to 74", "Generative AI: chatbot delivering solution-focused brief therapy; 9 sessions over 3 weeks", "ChatGPT used as a therapy chatbot; assessment only", "Depression (PHQ-9) d = 0.47 against assessment only at 3 weeks"],
+       ["Zhang 2025 (China)", "246 university students aged 18 to 22", "Generative AI: guided GPT-4 use; one 45-minute session", "Unguided GPT-4 use; no access", "Wellbeing (Ryff scale) d = 0.53 against no access, immediately after the session"],
+       ["Cheng and Ng 2026 (Hong Kong; users in 43 countries)", "274 adult dementia caregivers", "Generative AI: self-guided psychoeducation with a GPT-4o counselling chatbot; one month", "Waitlist", "Depression (PHQ-9) d = 0.37 at one month; no difference at two months"],
+       ["Bui et al. 2024 (USA)", "83 undergraduate students (median age 20)", "Generative AI: Elomia; 4 weeks, at least 30 minutes a week", "Wellness-module website", "Mean score changes only (no standardized between-group effect): BDI 1.14 (not significant) and GAD-7 1.27 at 4 weeks"],
+       ["Vowels et al. 2025 (UK)", "258 adults (mean age about 37)", "Generative AI: Amanda, a GPT-4o chatbot for relationship support", "Reappraisal writing task", "Wellbeing (WHO-5) improved in both groups; no between-group difference at 2 weeks"],
+       ["Fitzpatrick et al. 2017 (USA)", "70 students aged 18 to 28", "Rule-based: Woebot (CBT); up to 20 brief sessions over 2 weeks", "E-book on depression", "Depression (PHQ-9) d = 0.44 at 2 to 3 weeks; anxiety (GAD-7) d = 0.14, not significant"],
+       ["Fulmer et al. 2018 (USA)", "74 college students (mean age 22.9)", "Hybrid: Tess; 2 or 4 weeks", "E-book on depression", "Depression (PHQ-9) d = 0.68 at 2 to 4 weeks"],
+       ["Klos et al. 2021 (Argentina)", "181 university students aged 18 to 33", "Hybrid: Tess; 8 weeks", "Psychoeducation e-book", "Anxiety (GAD-7) d = 0.50 at 8 weeks; depression difference not significant"],
+       ["He et al. 2022 (China)", "148 young adults (mean age 18.8)", "Hybrid: XiaoE (CBT, natural language processing); 7 daily modules", "E-book; small-talk chatbot", "Depression (PHQ-9) d = 0.51 at 1 week and 0.31 at 1 month"],
+       ["Gleason et al. 2025 (USA)", "141 adolescents aged 13 to 17", "Hybrid: Woebot-based app; 4 weeks", "Group CBT by telehealth, four 60-minute sessions", "Depression (PHQ-8): chatbot non-inferior to group CBT at 4 weeks (difference -0.67, 95% CI -2.30 to 0.96)"],
+       ["Prochaska et al. 2026 (USA)", "202 adults aged 18 to 65", "Hybrid: Woebot for substance use; 8 weeks", "Psychoeducation", "Substance use fell in both groups; between-group d = 0.04, not significant, at 8 weeks"],
+       ["Sharp et al. 2025a (Australia)", "60 people aged 16 or over on eating disorder waitlists", "Rule-based: ED ESSI; one session of about 30 minutes", "Psychoeducation information sheets", "Eating disorder symptoms (EDE-Q): group-by-time effect ηp² = 0.09; chatbot within-group d = 0.40 at one month"],
+       ["Leo et al. 2022 (USA)", "153 adults aged 18 to 86 in orthopaedic care", "Hybrid: Wysa, with text access to human counsellors; 2 months", "Usual care; in-person counselling", "Depression (PROMIS) 4.8 points lower than usual care at 2 months"],
+       ["Ehrlich et al. 2024 (UK)", "417 first-year undergraduate students", "Architecture not reported: AI-enhanced wellbeing chatbot app; 6 or 8 weeks", "Not recorded in the extraction", "Wellbeing (SWEMWBS): no between-group difference in two trials"]
+     ]},
+
+    {"op": "reply", "tracker": 145,
+     "thread": "full table available in an appendix or supplementary file",
+     "text": "Supplementary file 1 now lists the characteristics of all 320 included records, and Section 4.1 has a table of the 14 comparative studies. (#145)"}
+  ]
+}
