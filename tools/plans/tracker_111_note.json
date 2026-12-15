@@ -1,0 +1,4 @@
+[
+  {"item": 111, "status": "Held - to check/decide", "notes_mode": "append",
+   "notes": "15 Dec (SP, tracked in v19, tools/plans/v19_letters_hawke_wang.json): Wang 2025a/b disambiguated: Wang 2025a = Wang L (Evaluating GenAI in Mental Health), 2025b = Wang X (Application and Ethical Implication of GenAI); all seven in-text Wang citations matched to Wang X in the extraction (56.6% of self-harm prompts flagged, >38% unhelpful or misleading) and now read 2025b. Still open for #111: confirm the bracketed examples and the architecture of the chatbots tested in Xue et al. (2023) (needs the PDF)."}
+]

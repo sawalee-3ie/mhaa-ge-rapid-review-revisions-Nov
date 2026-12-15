@@ -1,0 +1,20 @@
+{
+  "_note": "Tracker #161 (Sharp Admin): clinician co-design of safeguards added to the 4.4 findings (Hawke et al. 2025 position paper; Sharp et al. 2025a; Shankar et al. 2026, from the extraction) and to the Conclusions, as SL asked. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #161).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert", "tracker": 161,
+     "anchor": "(Park et al., 2025; Wang et al., 2025; Olisaeloka et al., 2026; Szoke et al., 2026).", "position": "after",
+     "text": " Clinicians were also involved in designing safeguards: a position paper on conversational agents for young people with mental health conditions recommended co-designing safety protocols with young people and clinicians, including escalation to human contact when risk is detected (Hawke et al. 2025); in the single-session eating disorder chatbot, health professionals’ concerns about monitoring medical and psychiatric risk were addressed through co-designed strategies (Sharp et al. 2025a); and a review of LLM-based conversational agents found clinician co-design in 12 of 27 studies (Shankar et al. 2026)."},
+
+    {"op": "insert", "tracker": 161,
+     "anchor": "does not show that any particular safeguard or combination of safeguards is sufficient.", "position": "after",
+     "text": " Co-designing the safety pathway with local clinicians and the services that will receive referrals, as recommended in the evidence (Section 4.4), may help define risk thresholds, escalation routes and realistic response times for the South African setting."},
+
+    {"op": "reply", "tracker": 161,
+     "thread": "co-design with local clinicians",
+     "text": "Agreed; 4.4 now reports that included studies co-designed or recommended co-designing safeguards with clinicians, and the Conclusions recommend co-designing the safety pathway with local clinicians and referral services. (#161)"}
+  ]
+}

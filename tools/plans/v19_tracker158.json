@@ -1,0 +1,16 @@
+{
+  "_note": "Tracker #158 (Sharp Admin): Table 6 incident-response row uses SL's milder wording, backed by the extraction (no protocol described: Bragazzi 2023, Li 2023, Humphries 2026; mandatory reporting for abuse disclosures: Mansoor 2025). Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #158).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 158,
+     "find": "Unexpected disclosure of crimes has no current protocol.",
+     "with": "Protocols for responding to unexpected disclosures of abuse or other crimes during AI-enabled mental health interventions remain insufficiently documented: several reviews and studies described none (Bragazzi et al. 2023; Li et al. 2023; Humphries et al. 2026). However, existing safeguarding and mandatory reporting requirements, particularly concerning child abuse, may apply depending on the jurisdiction (Mansoor et al. 2025)."},
+
+    {"op": "reply", "tracker": 158,
+     "thread": "We have had to deal with this",
+     "text": "Thank you; the row now says that protocols for such disclosures are rarely documented and that safeguarding and mandatory reporting duties, particularly for child abuse, may apply depending on jurisdiction. (#158)"}
+  ]
+}
