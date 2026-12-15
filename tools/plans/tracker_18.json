@@ -1,0 +1,5 @@
+[
+  {"item": 18, "status": "Applied", "notes_mode": "append",
+   "final": "Thank you. It refers to completion of the intervention itself, that is, the sessions or modules, not to retention in the study's follow-up, which is reported separately. The abstract, executive summary and Section 4.1 now say 'completion of intervention sessions' and note that definitions differed between studies; the median was 69 percent across the 67 records that reported a rate.",
+   "notes": "15 Dec (SP, tracked in v19, tools/plans/v19_tracker18.json): executive summary now 'completion of intervention sessions (median 69 percent)'; abstract wording came with #17; 4.1 completion sentence now '67 records that reported a rate'. The n = 86 vs 67 check: 87 records report completion (Evidence base n = 87, dataset field 1a.5) and 67 give a rate, so both figures are right. Reply in Isabelle's thread."}
+]

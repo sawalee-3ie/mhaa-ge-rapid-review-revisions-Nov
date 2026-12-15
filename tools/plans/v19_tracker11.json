@@ -1,0 +1,33 @@
+{
+  "_note": "Tracker #11 (Sharp Admin): protocol was not registered (SP, 14 Dec). 'Registered' wording replaced with 'pre-specified'; protocol added to Other references; Sempe -> Sempé to match the protocol's suggested citation. Output checked in Word, then copied over v19 (SL's convention).",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #11).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 11,
+     "find": "registered", "context": "following a registered protocol",
+     "with": "pre-specified"},
+
+    {"op": "replace", "tracker": 11,
+     "find": "the protocol registered on OSF (Sempe et al. 2026)",
+     "with": "a pre-specified protocol (Sempé et al. 2026)"},
+
+    {"op": "replace", "tracker": 11,
+     "find": "pre-registered", "context": "guided by a pre-registered protocol",
+     "with": "pre-specified"},
+
+    {"op": "replace", "tracker": 11, "find": "Sempe", "occurrence": 1, "with": "Sempé"},
+    {"op": "replace", "tracker": 11, "find": "Sempe", "occurrence": 1, "with": "Sempé"},
+    {"op": "replace", "tracker": 11, "find": "Sempe", "occurrence": 1, "with": "Sempé"},
+    {"op": "replace", "tracker": 11, "find": "Sempe", "occurrence": 1, "with": "Sempé"},
+
+    {"op": "insert_paragraph", "tracker": 11,
+     "after": "Schleider, Jessica L., and John R. Weisz. 2017.",
+     "text": "Sempé, Lucas, Suvarna Pande, Sanghwa Lee, Anil Thota, Anagha Marya Jose, Divya Pandey, and Sebastian Martinez. 2026. ‘A Rapid Evidence Mapping Protocol for the Girl Effect Mental Health Anywhere Anytime in South Africa’. London: International Initiative for Impact Evaluation (3ie)."},
+
+    {"op": "reply", "tracker": 11,
+     "thread": "Consider including where registered",
+     "text": "The protocol was not registered; the report now describes it as pre-specified and cites it in the reference list. (#11)"}
+  ]
+}

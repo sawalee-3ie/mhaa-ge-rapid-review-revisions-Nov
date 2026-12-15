@@ -1,0 +1,20 @@
+{
+  "_note": "Tracker #82 (Isabelle Amazon-Brown): how good are these effects? 4.1 In brief adds how the meta-analyses described their own effects (extraction quotes); 4.1 Implications adds the team's interpretation, labelled as such (SL #38 rule). Uses Cohen 1988 added under #36. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #82).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert", "tracker": 82,
+     "anchor": "youth-specific pooled estimates near g = 0.28 (Li et al. 2025).", "position": "after",
+     "text": " The meta-analyses themselves described effects of this size as small (Linardon et al. 2024; Du et al. 2025) or small to moderate (Feng et al. 2025; Hang et al. 2026); only multi-session CBT chatbots reached a moderate effect (g = 0.55; Gong et al. 2026)."},
+
+    {"op": "insert", "tracker": 82,
+     "anchor": "The evaluation is currently designed to detect an effect of 0.30", "position": "before",
+     "text": "In our interpretation, effects of this size are modest but could still be worthwhile for a low-cost tool that reaches young people who would otherwise receive no support. "},
+
+    {"op": "reply", "tracker": 82,
+     "thread": "curious if this is considered",
+     "text": "By convention these are small effects (Cohen 1988), as the meta-analyses themselves describe them; 4.1 now says so and adds our interpretation of what that means in practice. (#82)"}
+  ]
+}

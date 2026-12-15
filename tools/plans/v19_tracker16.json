@@ -1,0 +1,41 @@
+{
+  "_note": "Tracker #16 (Holly Bear): findings disaggregated by intervention type, following the Responses-doc revision (Figure 4 intervention-type column; estimates labelled by type in 4.1; breakdown and 'no generative AI-specific pooled estimate' in the abstract and executive summary; 3.2 vs 4.2 counts reconciled). Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #16).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace_image", "tracker": 16,
+     "caption": "Figure 4: Effects of comparable digital mental health interventions", "occurrence": 2,
+     "file": "tools/figures/figure4_effects_v19_tracker16.png"},
+
+    {"op": "insert", "tracker": 16,
+     "anchor": "Interventions showed small short-term benefits for depressive", "position": "before",
+     "text": "Of the included records, 132 concerned generative AI or LLM chatbots, 85 rule-based or hybrid chatbots, and 82 chatbots of unreported or mixed architecture. "},
+
+    {"op": "insert", "tracker": 16,
+     "anchor": "youth-specific estimates near 0.28", "context": "mostly between 0.26 and 0.70; youth-specific estimates near 0.28",
+     "position": "after",
+     "text": "; none is specific to generative AI"},
+
+    {"op": "insert", "tracker": 16,
+     "anchor": "and they attenuate within one to three months.", "position": "after",
+     "text": " None of these pooled estimates is specific to generative AI: the syntheses pooled chatbots of mixed architecture or broader digital interventions. Of the included records, 132 concerned generative AI or LLM chatbots, 85 rule-based or hybrid chatbots and 82 chatbots of unreported or mixed architecture."},
+
+    {"op": "insert", "tracker": 16,
+     "anchor": "and many include the same primary trials.", "position": "after",
+     "text": " None pooled generative AI chatbots alone: 17 pooled chatbots of mixed architecture (median 0.36, range 0.26 to 0.74), and four pooled broader digital interventions such as smartphone apps (0.18 to 0.68; Linardon et al. 2024; Gkintoni and Vantarakis 2026; Rodríguez-Rivas et al. 2025; Yildiz and Yildiz 2026). The only generative AI-specific pooled estimates, a subgroup of LLM-based chatbots, were not significant (depression g = 0.41, 95% CI −0.73 to 1.55; anxiety g = 0.71, 95% CI −0.33 to 1.76; Du et al. 2025)."},
+
+    {"op": "insert", "tracker": 16,
+     "anchor": "interaction terms or null results.", "position": "after",
+     "text": " By chatbot type, five trials tested generative AI chatbots, eight tested rule-based or hybrid chatbots such as Woebot, Tess and ED ESSI, and one did not report the architecture; the three generative AI trials with a standardized effect ranged from 0.37 to 0.53 (Kuta et al. 2026; Cheng and Ng 2026; Zhang 2025), and the five rule-based or hybrid trials from 0.04 to 0.68."},
+
+    {"op": "insert", "tracker": 16,
+     "anchor": "and 26 on hybrid architectures.", "position": "after",
+     "text": " The remaining 128 used AI or natural language processing of unclear architecture (57), several architectures (30), or other or unclear approaches (41). These counts come from the orchestration architecture extracted for this question and so differ from the intervention-type counts in Section 3.2."},
+
+    {"op": "reply", "tracker": 16,
+     "thread": "disaggregated more clearly by type of digital intervention",
+     "text": "Findings in 4.1 and Figure 4 are now labelled by intervention type; the abstract and executive summary give the breakdown and state that no pooled estimate is specific to generative AI; 4.2 explains why its counts differ from 3.2. (#16)"}
+  ]
+}

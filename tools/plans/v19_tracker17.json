@@ -1,0 +1,32 @@
+{
+  "_note": "Tracker #17 (Isabelle Amazon-Brown): uptake defined (abstract, executive summary, 4.1), uptake count 50 -> 51 after #162 (ED ESSI adds a rate; median unchanged at 68%), and SL's note on single-session definitions. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #17).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 17,
+     "find": "uptake and completion varied widely", "context": "positive, but uptake and completion varied widely",
+     "with": "uptake (the proportion of invited or eligible users who started the intervention) ranged from 2 to 100 percent and completion of intervention sessions from 0 to 100 percent, with definitions varying across studies"},
+
+    {"op": "replace", "tracker": 17,
+     "find": "with uptake and completion varying from near zero to near universal",
+     "with": "with uptake (the proportion of invited or eligible users who started the intervention; median 68 percent) and completion varying from near zero to near universal under definitions that differed between studies"},
+
+    {"op": "replace", "tracker": 17,
+     "find": "Uptake among invited or eligible users had a median of 68% but ranges from 2% to 100% across 50 studies.",
+     "with": "Uptake, the proportion of invited or eligible users who started the intervention, had a median of 68% and ranged from 2% to 100% across the 51 records that reported a rate; the denominator varied, from everyone assessed for eligibility to only those randomised."},
+
+    {"op": "insert", "tracker": 17,
+     "anchor": "(range 0 to 100 across 67 records) under study-specific definitions.", "position": "after",
+     "text": " In single-session studies the two measures could describe the same event: of the five that reported either, uptake meant starting the one session (or, in one study, completing it) and completion meant finishing it; in the single-session chatbot trial, 30 of 31 participants randomised to the chatbot received it and all 30 completed it (Sharp et al. 2025a)."},
+
+    {"op": "replace", "tracker": 17,
+     "find": "Uptake median 68 percent across 50 studies",
+     "with": "Uptake median 68 percent across 51 records"},
+
+    {"op": "reply", "tracker": 17,
+     "thread": "how is this defined",
+     "text": "Uptake is now defined in the abstract, executive summary and 4.1 as the proportion of invited or eligible users who started the intervention, with a note on how single-session studies defined it. (#17)"}
+  ]
+}

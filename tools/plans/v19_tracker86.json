@@ -1,0 +1,16 @@
+{
+  "_note": "Tracker #86 (Sharp Admin): 'handful' replaced with the count of follow-up rows in Figure 4 (eight; five of the six comparable rows lower, Linardon et al. 2024 at 5-12 weeks higher), counted from tools/figures/figure4_effects.py data. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #86).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 86,
+     "find": "The handful of orange follow-up rows are lower than the post-intervention rows, previewing the durability question that Figure 5 examines directly.",
+     "with": "Figure 4 includes eight follow-up rows (orange). Of the six that can be compared with an earlier estimate from the same source, five are lower; the exception is the smartphone apps meta-analysis, whose effect at 5 to 12 weeks was higher than at post-test (Linardon et al. 2024). Figure 5 examines these changes over time."},
+
+    {"op": "reply", "tracker": 86,
+     "thread": "Consider including the specific number",
+     "text": "The sentence now gives the number: eight follow-up rows, five of the six comparable ones lower than the earlier estimate. (#86)"}
+  ]
+}

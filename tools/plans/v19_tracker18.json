@@ -1,0 +1,20 @@
+{
+  "_note": "Tracker #18 (Isabelle Amazon-Brown): completion means completion of intervention sessions (executive summary wording and median; 4.1 '67 records that reported a rate', since 87 report completion). Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #18).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 18,
+     "find": "and completion varying from near zero to near universal",
+     "with": "and completion of intervention sessions (median 69 percent) varying from near zero to near universal"},
+
+    {"op": "replace", "tracker": 18,
+     "find": "(range 0 to 100 across 67 records)",
+     "with": "(range 0 to 100 across the 67 records that reported a rate)"},
+
+    {"op": "reply", "tracker": 18,
+     "thread": "is this completion of a tool",
+     "text": "Completion now refers explicitly to completion of the intervention sessions or modules, not study follow-up, in the abstract, executive summary and 4.1. (#18)"}
+  ]
+}

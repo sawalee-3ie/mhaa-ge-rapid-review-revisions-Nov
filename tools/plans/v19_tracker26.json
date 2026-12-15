@@ -1,0 +1,29 @@
+{
+  "_note": "Tracker #26 (Karina Rios Michel): single-session interventions defined at first use (executive summary) and in 1.2; programme names removed from the executive summary; 4.2 notes precedent for 15-30 minute single sessions (at least eight primary studies in the extraction). Session length still to confirm with Girl Effect. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #26).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert", "tracker": 26,
+     "anchor": "only 14 records carry explicit single-session framing", "context": "tested assumptions; only 14 records carry explicit single-session framing", "position": "after",
+     "text": " (interventions designed as one self-contained encounter that is useful even if the user does not return)"},
+
+    {"op": "replace", "tracker": 26,
+     "find": "the CBT frame and the Project YES and BEST frame",
+     "context": "does not adjudicate between the CBT frame and the Project YES and BEST frame",
+     "with": "a CBT-based approach and an approach modelled on existing single-session programs (Section 1.2)"},
+
+    {"op": "insert", "tracker": 26,
+     "anchor": "single-session interventions (SSIs) (Schleider and Weisz 2017; Schleider et al. 2025)", "position": "after",
+     "text": ", structured programs designed to be completed in one encounter and to be useful even if the person does not return"},
+
+    {"op": "insert", "tracker": 26,
+     "anchor": "could be treated as a design assumption to evaluate.", "position": "after",
+     "text": " Sessions of this length have precedent: at least eight primary studies delivered a single session of 15 to 30 minutes, including the single-session chatbot trial (Sharp et al. 2025a), but the evidence does not establish an optimal session length."},
+
+    {"op": "reply", "tracker": 26,
+     "thread": "We've not mentioned single session prior to this",
+     "text": "Single-session interventions are now defined in plain language at first use in the executive summary and in 1.2, and the executive summary no longer names specific programs. (#26)"}
+  ]
+}

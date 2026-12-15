@@ -1,0 +1,5 @@
+[
+  {"item": 86, "status": "Applied", "notes_mode": "append",
+   "final": "Agreed; the sentence now gives the number. Figure 4 includes eight follow-up rows. Six can be compared with an earlier estimate from the same source, and five of these are lower; the exception is the smartphone apps meta-analysis, whose effect at 5 to 12 weeks was higher than at post-test (Linardon et al. 2024), so the text no longer says that all follow-up rows are lower.",
+   "notes": "15 Dec (SP, tracked in v19, tools/plans/v19_tracker86.json): counted from the Figure 4 data (tools/figures/figure4_effects.py): 8 orange rows (Panel A 5: AI health programs MA, smartphone apps MA 1-4 wk and 5-12 wk, AI personalized treatment MA, conversational agent RCTs MA long-term; Panel B 3: caregiver chatbot 1 and 2 months, XiaoE T2). Comparable with an earlier row from the same source: 6; lower: 5; higher: Linardon 2024 at 5-12 weeks (0.35 vs 0.28). No earlier row: AI personalized treatment, caregiver chatbot at 1 month. The original claim that all follow-up rows are lower was corrected. Figure unchanged. Reply in Sharp Admin's thread."}
+]

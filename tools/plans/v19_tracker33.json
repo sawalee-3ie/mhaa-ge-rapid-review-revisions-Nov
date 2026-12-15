@@ -1,0 +1,20 @@
+{
+  "_note": "Tracker #33 (Holly Bear): executive summary opening sentence follows Holly's wording, framed around the review question (no MHAA in the executive summary, per #164); recency quantified (83% from 2023, 61% from 2025; dataset Index years). Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #33).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 33,
+     "find": "The included evidence base is large, recent, and mostly indirect.",
+     "with": "The included evidence base is recent but has limited direct applicability to generative AI interventions for young people in South Africa: most records come from high-income or globally scoped settings, concern adult or mixed-age populations, or evaluate interventions that are not based on generative AI."},
+
+    {"op": "insert", "tracker": 33,
+     "anchor": "83 percent published from 2023 onward", "position": "after",
+     "text": " and 61 percent from 2025"},
+
+    {"op": "reply", "tracker": 33,
+     "thread": "The evidence base is recent but has limited direct applicability",
+     "text": "The opening sentence now follows your suggestion, framed around the review question, and recency is quantified (83 percent published from 2023 onward, 61 percent from 2025). (#33)"}
+  ]
+}

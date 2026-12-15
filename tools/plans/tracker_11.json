@@ -1,0 +1,5 @@
+[
+  {"item": 11, "status": "Applied", "notes_mode": "append",
+   "final": "Thank you. The protocol was not registered, so the report now describes it as a pre-specified protocol (abstract Methods, Section 2 and Strengths) and cites it in full in the reference list (Sempé et al. 2026). The citation in Section 2, which read 'Lucas et al. 2026', was also corrected.",
+   "notes": "14 Dec (SP, tracked in v19): protocol confirmed not registered (SP). 'registered protocol' (abstract Methods), 'protocol registered on OSF' (Section 2) and 'pre-registered protocol' (Strengths) changed to 'pre-specified'; protocol added to Other references from its suggested citation; Sempe -> Sempé in all five citations; reply in the thread. PRISMA-ScR item 5 still points to Section 2.1 (unchanged). Where the protocol can be accessed is not stated (not published)."}
+]

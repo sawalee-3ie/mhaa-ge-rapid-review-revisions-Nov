@@ -1,0 +1,34 @@
+{
+  "_note": "Tracker #36 (Isabelle Amazon-Brown): effect-size thresholds added with a citation (Cohen 1988) in the executive summary and 4.1; 'standardized mean differences, mostly Hedges' g' because the 0.26-0.70 range mixes g and SMD; Cohen 1988 added to Other references. Headline 'small' kept. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #36).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert", "tracker": 36,
+     "anchor": "as reported in the included meta-analyses", "occurrence": 1, "position": "after",
+     "text": "; by convention, about 0.2 is considered a small effect, 0.5 moderate and 0.8 large; Cohen 1988"},
+    {"op": "insert", "tracker": 36,
+     "anchor": "as reported in the included meta-analyses", "occurrence": 2, "position": "after",
+     "text": "; by convention, about 0.2 is considered a small effect, 0.5 moderate and 0.8 large; Cohen 1988"},
+
+    {"op": "replace", "tracker": 36,
+     "find": "pooled Hedges’ g", "context": "(pooled Hedges’ g mostly between",
+     "with": "pooled standardized mean differences"},
+
+    {"op": "replace", "tracker": 36,
+     "find": "Hedges’ g, a standardized mean difference,", "occurrence": 1,
+     "with": "standardized mean differences, mostly Hedges’ g,"},
+    {"op": "replace", "tracker": 36,
+     "find": "Hedges’ g, a standardized mean difference,", "occurrence": 1,
+     "with": "standardized mean differences, mostly Hedges’ g,"},
+
+    {"op": "insert_paragraph", "tracker": 36,
+     "after": "Coghlan, Simon, Kobi Leins, Susie Sheldrick",
+     "text": "Cohen, Jacob. 1988. Statistical Power Analysis for the Behavioral Sciences. 2nd ed. Hillsdale, NJ: Lawrence Erlbaum Associates."},
+
+    {"op": "reply", "tracker": 36,
+     "thread": "what does g mean please",
+     "text": "g is Hedges’ g, a standardized mean difference; it is now defined at first use and in the abbreviations, with the conventional thresholds for small, moderate and large effects (Cohen 1988). (#36)"}
+  ]
+}

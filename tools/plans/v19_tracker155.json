@@ -1,0 +1,178 @@
+{
+ "_note": "Tracker #155 (Holly Bear): GenAI x single-session count (8; RQ1b output: architecture_class GenAI and ssi_framing TRUE) in a new paragraph before Table 4, and directness ratings at the start of Table 3 'Evidence basis / applicability' and Table 4 'Rationale' cells. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+ "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+ "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #155).docx",
+ "author": "SP",
+ "initials": "SP",
+ "edits": [
+  {
+   "op": "insert_paragraph",
+   "tracker": 155,
+   "before": "Table 4. Design parameters for MHAA",
+   "ppr_from": "The review can therefore inform some decisions, while there ",
+   "keep_numbering": false,
+   "text": "Few records match the MHAA model directly. Of the included design records, 81 concerned generative AI and 14 carried explicit single-session framing; eight concerned both, six of them primary studies (four including 18- to 24-year-olds) and none from South Africa. Only one primary study addressed young people, generative AI and South Africa together. Our search centred on conversational AI and did not systematically capture the wider digital single-session literature. Tables 3 and 4 therefore rate the evidence behind each recommendation as direct (generative AI in a single-session format), partly direct (generative AI or a single-session format but not both, or South African evidence), or extrapolated (rule-based or hybrid chatbots, broader digital interventions or multi-session delivery).",
+   "occurrence": 2
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Three package-level trials favored CBT-based ",
+   "position": "before",
+   "text": "Directness: Partly direct: single-session evidence from a rule-based chatbot; CBT effects from multi-session programs. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "81 GenAI, 73 rule-based, ",
+   "position": "before",
+   "text": "Directness: Partly direct: generative AI, mostly multi-session. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "88 percent English-only (",
+   "position": "before",
+   "text": "Directness: Partly direct: one South African generative AI study; the rest rule-based or hybrid. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "57 percent of self-harm p",
+   "position": "before",
+   "text": "Directness: Partly direct: generative AI reviews; not single-session. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Uptake median 68 percent ",
+   "position": "before",
+   "text": "Directness: Extrapolated: mixed architectures, mostly multi-session. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "PHQ-9 in 54 and GAD-7 in 48 of 193 instrument",
+   "position": "before",
+   "text": "Directness: Extrapolated: instrument use across all record types. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "No-registration access wi",
+   "position": "before",
+   "text": "Directness: Partly direct: mostly rule-based or hybrid deployments; generative AI for third-party data risks. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Cost per user, staffing models, and sustained delivery are almost",
+   "position": "before",
+   "text": "Directness: Extrapolated: one rule-based platform. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "No included record addres",
+   "position": "before",
+   "text": "Directness: Not applicable: outside the evidence base. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Sycophantic responses rat",
+   "position": "before",
+   "text": "Directness: Partly direct: generative AI and rule-based evidence; none single-session. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Duration missing or uncle",
+   "position": "before",
+   "text": "Directness: Direct but thin: eight generative AI single-session records, none comparing session lengths. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Three package-level trials favored CBT over a",
+   "position": "before",
+   "text": "Directness: Partly direct: single-session evidence from a rule-based chatbot; CBT effects from multi-session programs. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "No architecture consisten",
+   "position": "before",
+   "text": "Directness: Partly direct: generative AI, mostly multi-session. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Availability, perceived e",
+   "position": "before",
+   "text": "Directness: Extrapolated: mixed architectures. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "isiZulu rated essential a",
+   "position": "before",
+   "text": "Directness: Partly direct: one South African generative AI study. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Review evidence for ages ",
+   "position": "before",
+   "text": "Directness: Partly direct: 15 primary studies of 18- to 24-year-olds, mostly students in high-income settings. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Consent reporting was thi",
+   "position": "before",
+   "text": "Directness: Extrapolated: rule-based or hybrid deployments. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Components have individua",
+   "position": "before",
+   "text": "Directness: Partly direct: generative AI and NLP chatbot precedents. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "No South African referral",
+   "position": "before",
+   "text": "Directness: Extrapolated: no South African referral model. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Anonymity-by-design exemp",
+   "position": "before",
+   "text": "Directness: Partly direct: mostly rule-based or hybrid deployments; generative AI for third-party data risks. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "Keyword detection with si",
+   "position": "before",
+   "text": "Directness: Partly direct: generative AI reviews and chatbot audits. "
+  },
+  {
+   "op": "insert",
+   "tracker": 155,
+   "anchor": "A deployed system that differed from the one evaluated was withdrawn after giving harmful advice (Section 4.4). Dri",
+   "position": "before",
+   "text": "Directness: Extrapolated: one withdrawn chatbot; monitoring mostly proposed. "
+  },
+  {
+   "op": "reply",
+   "tracker": 155,
+   "thread": "how much of the evidence is directly relevant to the specific MHAA model",
+   "text": "Section 5.3 now states how many records combine generative AI with a single-session format (eight), and Tables 3 and 4 rate the evidence behind each recommendation as direct, partly direct or extrapolated. (#155)"
+  }
+ ]
+}

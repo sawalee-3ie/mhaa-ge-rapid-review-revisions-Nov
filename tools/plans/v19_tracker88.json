@@ -1,0 +1,16 @@
+{
+  "_note": "Tracker #88 (Isabelle Amazon-Brown): attrition figures come mostly from multi-session interventions (Li et al. 2025: 25 of 29 studies ran two weeks or longer; classifiable attrition records 32 multi-session vs 18 single-session, 5 SSI-framed). Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #88).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert", "tracker": 88,
+     "anchor": "which the authors suggest some people mistook for the clinic’s intake form (Sharp et al. 2025a).", "position": "after",
+     "text": " These figures come mostly from multi-session interventions: in the largest youth meta-analysis, 25 of 29 included studies ran for two weeks or longer (Li et al. 2025), and among the records reporting attrition detail whose session format could be classified, 32 were multi-session and 18 single-session (only five had explicit single-session framing). For a single-session design, the more relevant measures are drop-off within the session and loss to follow-up at the outcome assessment, for which the evidence provides few direct estimates."},
+
+    {"op": "reply", "tracker": 88,
+     "thread": "these attrition figures are mostly for multi-session",
+     "text": "Yes; 4.1 now states that these figures come mostly from multi-session interventions and notes which measures matter for a single-session design. (#88)"}
+  ]
+}

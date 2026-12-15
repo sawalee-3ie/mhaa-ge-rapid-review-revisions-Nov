@@ -359,7 +359,7 @@ class Reviser:
         self.split_at(p, offset)
         _, prev_run, _ = self.runs_between(p, offset, offset)
         _, _, next_run = self.runs_between(p, offset, offset)
-        fmt = prev_run if position == "after" else (next_run or prev_run)
+        fmt = prev_run if position == "after" else (next_run if next_run is not None else prev_run)
         new = self.make_ins(e["text"], fmt)
         if prev_run is not None:
             self.place_after(prev_run, new)
