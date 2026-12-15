@@ -1,0 +1,4 @@
+﻿[
+  {"item": 166, "status": "Held - to check/decide", "notes_mode": "append",
+   "notes": "15 Dec (SP checked the PDF, Report-revision/Zhang et al 2025.pdf): Zhang et al. 2025 is a systematic review and meta-analysis of generative or hybrid AI mental health chatbots (search to March 2025, 11 databases; review of quantitative studies; meta-analysis of 14 RCTs, ES = 0.30, 95% CI 0.004 to 0.59, P = .047, N = 6314). It meets the eligibility criteria in 2.1 (review of AI chatbots with mental health outcomes; adult evidence eligible). If EPPI shows it was excluded or left unscreened, it was likely missed; adding it would contradict the #16 wording in 4.1 that the only generative AI-specific pooled estimates (Du et al. 2025 LLM subgroup) were not significant. Still needs the EPPI screening record and SP's decision."}
+]

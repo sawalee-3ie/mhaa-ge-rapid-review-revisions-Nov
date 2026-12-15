@@ -622,7 +622,8 @@ class Reviser:
         info = self.thread_index()
         if "thread" in e:
             n = norm(e["thread"]).lower()
-            roots = {v["root"] for v in info.values() if n in norm(v["text"]).lower()}
+            roots = {v["root"] for v in info.values() if n in norm(v["text"]).lower()
+                     and (not e.get("thread_author") or v["author"] == e["thread_author"])}
             label = f"thread text {e['thread']!r}"
         elif "tracker" in e:
             # replies by SL name the tracker number: "(#80)", "(#55, #80)", "tracker #80"
