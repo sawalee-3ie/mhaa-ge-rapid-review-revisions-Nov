@@ -10,6 +10,10 @@ done: Supplementary file 1 built and cited in 3.2; the 4.1 comparative table and
 corrections are still for you. #93: three boxes drafted in `drafts/tracker93_example_boxes.md`
 for you to choose from. 20 items remain open (13 Held, 7 Applied - partly).
 
+**Update 3, 15 Dec:** #93 done: all three boxes added to v19. 19 items remain open
+(12 Held, 7 Applied - partly). Still for you in Group 1: #145 (4.1 table, count
+corrections) and #164.
+
 This file lists the tracker items that were open on 15 Dec (originally 27),
 grouped by who has to act. Each entry gives what is still open, what I checked, the
 options, and a recommendation. Tracker numbers are as in
