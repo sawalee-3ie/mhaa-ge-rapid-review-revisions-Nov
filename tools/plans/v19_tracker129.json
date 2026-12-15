@@ -1,0 +1,16 @@
+{
+  "_note": "Tracker #129 (Sharp Admin): Figure 9 redrawn (tools/figures/figure9_measures.py) with the DASS-21 under Depression and Anxiety as well as Distress / stress, a note on instruments with subscales, and plain-language footnote wording. Counts as in the v19 figure (hand-edited by SL for #162). Image swap is not a tracked change. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #129).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace_image", "tracker": 129,
+     "caption": "Figure 9: Measurements at a glance, by outcome domain", "occurrence": 2,
+     "file": "tools/figures/figure9_measures_v19_tracker129.png"},
+
+    {"op": "reply", "tracker": 129,
+     "thread": "Not sure I agree with DASS-21",
+     "text": "Agreed; Figure 9 now shows the DASS-21 under depression and anxiety as well as distress/stress, with a note that instruments with subscales appear under each domain they measure. (#129)"}
+  ]
+}
