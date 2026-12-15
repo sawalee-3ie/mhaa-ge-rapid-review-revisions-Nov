@@ -1,0 +1,11 @@
+{
+  "_note": "Tracker #164 (publication framing), SP decisions 15 Dec 2026: remove the commissioning sentence from the abstract (Girl Effect asked that MHAA and its work not be up-front background; the commissioning is disclosed in 1.2 and the funding statement); keep the 1.2 commissioning sentence; neutral title, running header and executive summary confirmed. Still to decide: South Africa as a case setting; funder-role statement; Gemma Sharp's involvement in screening or extracting her own studies. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #164).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "delete", "tracker": 164,
+     "find": " This review was commissioned by Girl Effect to inform the design, safeguarding and evaluation of Mental Health Anytime Anywhere (MHAA), a generative AI mental health intervention being developed for young adults aged 18-24 in South Africa."}
+  ]
+}

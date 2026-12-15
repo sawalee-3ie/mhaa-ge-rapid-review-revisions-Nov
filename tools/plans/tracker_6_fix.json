@@ -1,0 +1,4 @@
+[
+  {"item": 6, "status": "Applied", "notes_mode": "replace",
+   "notes": "Tied to the held Context section (#5). 15 Dec (SP): the sentence was deleted by SL in her Word edits to v9 on 27 Nov (commit fbb5265, 'Background edits incl. MHAA sentence removed', logged under #2/#51; the #6 status was not updated then); it remains in v19 as a tracked deletion. Checked against every report version in git: visible up to v8, gone from v9. Resolved after the #164 decision (MHAA introduced only in 1.2). Reply in Amalia's thread."}
+]

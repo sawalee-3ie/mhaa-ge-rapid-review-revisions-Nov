@@ -1,0 +1,12 @@
+[
+  {"item": 146, "status": "Applied", "notes_mode": "append",
+   "final": "Agreed, the sentence was unclear. The opening of Section 5.1 now says plainly that our findings are consistent with earlier work on mental health chatbots, which has described both potential benefits and unresolved problems.",
+   "notes": "15 Dec (SP audit): the 5.1 opening sentence was already rewritten by SL (tracked) and the thread resolved with a reply citing #146; the proposed wording is in v19 in full. The rest of the 5.1 paragraph rewrite belongs to #147 (Rollwage et al. 2024 check), which stays open."},
+  {"item": 32, "status": "Applied", "notes_mode": "append",
+   "final": "Thank you. The executive summary was restructured and, under the publication framing agreed for the report, no longer refers to the MHAA pilot and feasibility study, so the reference that appeared before the study was introduced has gone. Implications for the evaluation are set out in Section 5.4.",
+   "notes": "15 Dec (SP audit): 'pilot and feasibility' no longer appears anywhere in v19 (removed with the v18 executive-summary restructure and #164); SL's question about framing MHAA is settled by SP's #164 decisions. No text change; reply in Karina's thread."},
+  {"item": 45, "status": "Applied - partly", "notes_mode": "append",
+   "notes": "15 Dec (SP audit; tracked in v19, tools/plans/v19_tracker32_45_115.json): the commented sentence left the executive summary in v18, but the same point remained in 4.1 Implications; rewritten in plain terms ('the evaluation plans for up to 35% of participants to drop out by the four-week follow-up. That is a cautious allowance, since studies in the largest youth meta-analysis lost a median of about 23% (Li et al. 2025)...'). Reply in Isabelle's thread. Still open: confirm the 35% allowance with the evaluation team."},
+  {"item": 115, "status": "Applied - partly", "notes_mode": "append",
+   "notes": "15 Dec (SP audit; tracked in v19): caveat added in 4.3 after the stress-test sentence: the pooled figures come mainly from multi-session interventions (Section 4.1, see #88) and Zuri was Tess adapted for perinatal depression (Gual-Montolio et al. 2022, 1c.5 'Healthy Moms adaptation'), so for a single-session tool the relevant losses are non-completion of the session and loss to follow-up. Zuri's number of sessions is not recorded in the extraction, so not claimed. Reply in Karina's thread. Still open: the 35% definition with the evaluation team."}
+]

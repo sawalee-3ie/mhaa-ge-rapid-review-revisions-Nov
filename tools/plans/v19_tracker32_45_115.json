@@ -1,0 +1,26 @@
+{
+  "_note": "From the 15 Dec audit of pending items (SP): #32 moot (the executive summary no longer mentions the pilot and feasibility study); #45 4.1 sentence on the 35% allowance rewritten in plain terms; #115 caveat in 4.3 that the attrition settings differ from a single-session design (multi-session pooled figures, #88; Zuri = Tess adapted for perinatal depression, Gual-Montolio et al. 2022). #146 needs no edit (already done by SL). Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #32 #45 #115).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 45,
+     "find": "the 35% attrition assumption at four weeks looks conservative relative to a median study attrition of near 23%, but the wide range and the early concentration of drop-off may justify keeping it.",
+     "with": "the evaluation plans for up to 35% of participants to drop out by the four-week follow-up. That is a cautious allowance, since studies in the largest youth meta-analysis lost a median of about 23% (Li et al. 2025); but drop-out varied widely and was concentrated early, so keeping the 35% allowance is reasonable."},
+
+    {"op": "insert", "tracker": 115,
+     "anchor": "should be stress-tested against the mechanisms of disengagement documented in comparable settings.", "position": "after",
+     "text": " These settings differ from a single-session design: the pooled figures come mainly from multi-session interventions (Section 4.1), and the Zuri deployment was an adaptation of the Tess chatbot for perinatal depression (Gual-Montolio et al. 2022), so for a single-session tool the more relevant losses are non-completion of the session and loss to follow-up at the outcome assessment."},
+
+    {"op": "reply", "tracker": 32,
+     "thread": "first time we mention this",
+     "text": "The executive summary no longer refers to the pilot and feasibility study; implications for the evaluation are set out in Section 5.4. (#32)"},
+    {"op": "reply", "tracker": 45,
+     "thread": "please somebody explain this sentence",
+     "text": "This sentence is no longer in the executive summary; the same point in Section 4.1 now explains the 35 percent allowance in plain terms. (#45)"},
+    {"op": "reply", "tracker": 115,
+     "thread": "attrition over a multisession design",
+     "text": "4.3 now notes that these attrition figures come from multi-session and perinatal settings and names the losses that matter for a single-session design. (#115)"}
+  ]
+}

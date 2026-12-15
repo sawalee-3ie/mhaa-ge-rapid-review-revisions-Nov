@@ -1,0 +1,24 @@
+{
+  "_note": "Trackers #5 (Holly), #6 (Amalia), #10 (Karina): resolved after SP's #164 decisions (MHAA introduced only in 1.2). #10: 1.2 describes MHAA as a bounded single session of 15 to 30 minutes (length confirmed by SP). Replies in the three threads. Approved by SP 15 Dec 2026. Output checked, then copied over v19.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #5 #6 #10).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert", "tracker": 10,
+     "anchor": "being developed to provide brief, evidence-informed mental health support", "position": "after",
+     "text": " in a single, bounded session of 15 to 30 minutes"},
+
+    {"op": "reply", "tracker": 5,
+     "thread": "I would probably avoid introducing MHAA in the background",
+     "text": "MHAA is no longer introduced in the abstract, executive summary or Rationale; the abstract’s context paragraph presents South Africa as the case setting, and the review’s link to MHAA is stated once, at the start of Section 1.2. (#5)"},
+
+    {"op": "reply", "tracker": 6,
+     "thread": "sounds like we replicate errors",
+     "text": "The sentence has been deleted, and MHAA is now introduced only in Section 1.2. (#6)"},
+
+    {"op": "reply", "tracker": 10,
+     "thread": "This makes it sound like its live",
+     "text": "Section 1.2 now says MHAA is in development and describes it as a bounded single-session intervention of 15 to 30 minutes for young adults aged 18 to 24. (#10)"}
+  ]
+}

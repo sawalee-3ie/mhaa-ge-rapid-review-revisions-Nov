@@ -1,0 +1,11 @@
+[
+  {"item": 5, "status": "Applied", "notes_mode": "append",
+   "final": "Agreed. MHAA is no longer introduced in the background or rationale: the abstract, executive summary and Section 1.1 do not name MHAA or Girl Effect, so the review stands alone as a contribution to the wider literature. The abstract has a separate context paragraph that presents South Africa as the case setting, and the review's link to MHAA is stated once, at the start of Section 1.2, together with the funding statement in 'About this report'.",
+   "notes": "15 Dec (SP): resolved by the #164 decisions (abstract commissioning sentence removed; 1.2 commissioning sentence kept as the single disclosure). The separate Context section with MHAA proposed in the draft was not created: Holly's point is met by keeping MHAA out of the front matter, and the abstract context paragraph carries South Africa only. Checked 15 Dec: no MHAA or Girl Effect in the abstract, executive summary or 1.1. Reply in Holly's thread."},
+  {"item": 6, "status": "Applied", "notes_mode": "append",
+   "final": "Agreed. The sentence ('The Girl Effect Mental Health Anytime Anywhere (MHAA) intervention is being designed in this context') has been deleted, so the background no longer reads as if MHAA inherits the problems described before it. MHAA is now introduced only in Section 1.2.",
+   "notes": "15 Dec (SP): the sentence was deleted by SL in v14 (#164 framing); confirmed absent from v19. Reply in Amalia's thread."},
+  {"item": 10, "status": "Applied", "notes_mode": "append",
+   "final": "Agreed. Section 1.2 now makes clear that MHAA is still being developed and describes it as a tool to provide brief, evidence-informed mental health support in a single, bounded session of 15 to 30 minutes, initially for young adults aged 18 to 24, designed to complement rather than replace professional care.",
+   "notes": "15 Dec (SP, tracked in v19, tools/plans/v19_tracker5_6_10.json): 'in a single, bounded session of 15 to 30 minutes' added to the 1.2 description (session length confirmed by SP, 15 Dec); 'being developed' was already in 1.2 (24 Nov). Reply in Karina's thread."}
+]
