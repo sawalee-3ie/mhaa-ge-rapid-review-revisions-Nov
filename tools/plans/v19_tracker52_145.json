@@ -1,0 +1,19 @@
+{
+  "_note": "#52 (Karina): SP 15 Dec, fallback option: only the review's own finding added to 1.1 (time pressure and burden among the recurring reasons for drop-out, 4.1 'Retention and attrition', 122 records); the two unsourced claims (time poverty among young South Africans; 'most common number of sessions is one') not added. MHAA not named (1.1 stays neutral, #164). #145 (Holly), part 1: 3.2 points to the new Supplementary file 1 (Report-revision/Supplementary file 1 - Characteristics of included records.xlsx, built by tools/build_supplementary_characteristics.py). The 4.1 comparative-studies table and the six 4.1 count corrections wait for SP's decision. New text in ASD-STE100 style.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #52 #145).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert", "tracker": 52,
+     "anchor": "deterring many from seeking help through conventional services (van der Schyff et al. 2023).", "position": "after",
+     "text": " Time is a further barrier. In the evidence reviewed here, time pressure and burden were among the recurring reasons why people stopped using digital interventions (Section 4.1). This is one reason to test a brief, single-session design (Section 1.2)."},
+    {"op": "reply", "tracker": 52,
+     "thread": "time poverty",
+     "text": "Section 1.1 now adds time as a barrier, using the review's finding that time pressure and burden were recurring reasons for drop-out. (#52)"},
+
+    {"op": "insert", "tracker": 145,
+     "anchor": "and 6 (1.9%) other non-empirical or unclear records.", "position": "after",
+     "text": " Supplementary file 1 lists the characteristics of each included record."}
+  ]
+}
