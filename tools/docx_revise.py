@@ -20,6 +20,9 @@ Plan format (see tools/plans/example_plan.json):
     {"op": "insert",  "anchor": "existing words", "position": "after", "text": " added words"},
     {"op": "delete",  "find": "words to delete", "context": "..."},
     {"op": "insert_paragraph", "after": "text in the paragraph above", "text": "New paragraph."},
+    {"op": "delete_paragraph", "find": "start of the paragraph"},
+    {"op": "insert_table", "after": "...", "format_from": "text in an existing table cell",
+     "widths": [1700, 4000, 3966], "header": ["A", "B", "C"], "rows": [["a", "b", "c"]]},
     {"op": "reply",   "thread": "text from any comment in the thread", "text": "Changed to X. (#80)"},
     {"op": "reply",   "tracker": 80, "text": "...", "resolve": true},
     {"op": "resolve", "thread": "text from any comment in the thread"}
@@ -347,6 +350,102 @@ class Reviser:
             self.place_after(last_wrap, self.make_ins(e["with"], first_run))
         self.log(e, before_text, self.ptext(p))
 
+    def op_delete_paragraph(self, e):
+        """Delete a whole paragraph (text and paragraph mark) as one tracked deletion."""
+        p, _, _ = self.locate(e["find"], e.get("occurrence"), "find")
+        self.check_editable_paragraph(p)
+        if has_ancestor(p, {q("w:tbl")}):
+            raise EditError("delete_paragraph does not work inside tables.")
+        before_text = self.ptext(p)
+        self.explode_runs(p)
+        runs, _, _ = self.runs_between(p, 0, len(before_text))
+        if runs:
+            self.delete_runs(runs)
+        ppr = p.find(PPR)
+        if ppr is None:
+            ppr = etree.Element(PPR)
+            p.insert(0, ppr)
+        prpr = ppr.find(RPR)
+        if prpr is None:
+            prpr = etree.SubElement(ppr, RPR)
+        if prpr.find(INS) is not None or prpr.find(DEL) is not None:
+            raise EditError("the paragraph mark already has a tracked change; delete it in Word.")
+        prpr.insert(0, self.rev(DEL))
+        self.log(e, before_text, "(paragraph deleted)")
+
+    def op_insert_table(self, e):
+        """Insert a tracked table after a paragraph. Rows and paragraph marks are marked as inserted.
+
+        {"op": "insert_table", "after": "text of the paragraph above", "format_from": "text in a cell
+         of an existing table (its table properties are copied)", "widths": [1700, 4000, 3966],
+         "header": ["A", "B", "C"], "header_fill": "D9E2F3", "rows": [["a", "b", "c"], ...]}
+        """
+        anchor, _, _ = self.locate(e["after"], e.get("occurrence"), "after")
+        self.check_editable_paragraph(anchor)
+        if has_ancestor(anchor, {q("w:tbl")}):
+            raise EditError("the anchor paragraph is inside a table.")
+        src_p, _, _ = self.locate(e["format_from"], None, "format_from")
+        src_tbl = src_p
+        while src_tbl is not None and src_tbl.tag != q("w:tbl"):
+            src_tbl = src_tbl.getparent()
+        if src_tbl is None:
+            raise EditError("'format_from' text is not inside a table.")
+        widths = [int(w) for w in e["widths"]]
+        rows = ([e["header"]] if e.get("header") else []) + e["rows"]
+        if any(len(r) != len(widths) for r in rows):
+            raise EditError("every row needs one cell per width.")
+        src_run = next((r for r, _, t, _ in self.pieces(src_p) if t and t != PLACEHOLDER), None)
+        tbl = etree.Element(q("w:tbl"))
+        tblpr = copy.deepcopy(src_tbl.find("w:tblPr", NS))
+        for el in tblpr.findall("w:tblPrChange", NS):
+            tblpr.remove(el)
+        tw = tblpr.find("w:tblW", NS)
+        if tw is not None:
+            tw.set(q("w:w"), str(sum(widths)))
+            tw.set(q("w:type"), "dxa")
+        tbl.append(tblpr)
+        grid = etree.SubElement(tbl, q("w:tblGrid"))
+        for w in widths:
+            etree.SubElement(grid, q("w:gridCol")).set(q("w:w"), str(w))
+        for ri, cells in enumerate(rows):
+            is_header = bool(e.get("header")) and ri == 0
+            tr = etree.SubElement(tbl, q("w:tr"))
+            trpr = etree.SubElement(tr, q("w:trPr"))
+            if is_header:
+                etree.SubElement(trpr, q("w:tblHeader"))
+            mark = self.rev(INS)
+            self.my_para_marks.add(mark.get(WID))
+            trpr.append(mark)
+            for w, text in zip(widths, cells):
+                tc = etree.SubElement(tr, q("w:tc"))
+                tcpr = etree.SubElement(tc, q("w:tcPr"))
+                tcw = etree.SubElement(tcpr, q("w:tcW"))
+                tcw.set(q("w:w"), str(w))
+                tcw.set(q("w:type"), "dxa")
+                if is_header and e.get("header_fill"):
+                    shd = etree.SubElement(tcpr, q("w:shd"))
+                    shd.set(q("w:val"), "clear")
+                    shd.set(q("w:color"), "auto")
+                    shd.set(q("w:fill"), e["header_fill"])
+                p = etree.SubElement(tc, P)
+                p.set(q("w14:paraId"), new_hex_id(self.para_ids, 0x80000000))
+                p.set(q("w14:textId"), "77777777")
+                ppr = etree.SubElement(p, PPR)
+                prpr = etree.SubElement(ppr, RPR)
+                pm = self.rev(INS)
+                self.my_para_marks.add(pm.get(WID))
+                prpr.append(pm)
+                ins = self.make_ins(text, src_run)
+                self._set_bold(ins.find(R), is_header)
+                p.append(ins)
+        self.place_table_after(anchor, tbl)
+        self.log(e, f"(new table after: ...{self.ptext(anchor)[:100]}...)",
+                 " / ".join(" | ".join(c[:30] for c in r) for r in rows)[:700])
+
+    @staticmethod
+    def place_table_after(anchor, tbl):
+        anchor.addnext(tbl)
+
     def op_insert(self, e):
         p, s, end = self.find_range(e, "anchor")
         self.check_editable_paragraph(p)
@@ -380,7 +479,7 @@ class Reviser:
         new_p.set(q("w14:textId"), "77777777")
         fmt_src = anchor
         if e.get("ppr_from"):                      # copy paragraph formatting from another paragraph
-            fmt_src, _, _ = self.locate(e["ppr_from"], None, "ppr_from")
+            fmt_src, _, _ = self.locate(e["ppr_from"], e.get("ppr_from_occurrence"), "ppr_from")
         ppr = fmt_src.find(PPR)
         ppr = copy.deepcopy(ppr) if ppr is not None else etree.Element(PPR)
         for tag in ("w:sectPr", "w:pPrChange"):
@@ -642,7 +741,8 @@ class Reviser:
         ops = {"replace": self.op_replace, "delete": lambda e: self.op_replace(e, delete_only=True),
                "insert": self.op_insert, "insert_paragraph": self.op_insert_paragraph,
                "reply": self.op_reply, "resolve": self.op_resolve,
-               "replace_image": self.op_replace_image}
+               "replace_image": self.op_replace_image,
+               "delete_paragraph": self.op_delete_paragraph, "insert_table": self.op_insert_table}
         errors = 0
         for i, e in enumerate(edits, 1):
             op = e.get("op")
@@ -679,6 +779,13 @@ def text_signature(root):
 
 def reject_mine(root, my_ids, my_para_marks):
     root = copy.deepcopy(root)
+    for tr in list(root.iter(q("w:tr"))):              # rows inserted by this run (insert_table)
+        mark = tr.find("w:trPr/w:ins", NS)
+        if mark is not None and mark.get(WID) in my_para_marks:
+            tr.getparent().remove(tr)
+    for tbl in list(root.iter(q("w:tbl"))):
+        if tbl.find("w:tr", NS) is None:
+            tbl.getparent().remove(tbl)
     for p in list(root.iter(P)):
         mark = p.find("w:pPr/w:rPr/w:ins", NS)
         if mark is not None and mark.get(WID) in my_para_marks:

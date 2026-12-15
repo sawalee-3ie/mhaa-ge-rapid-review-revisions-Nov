@@ -1,0 +1,63 @@
+{
+  "_note": "Trackers #61 and #64 (Holly Bear): SP decision 15 Dec 2026. The PICoST list in 2.1 is replaced by an eligibility table (Included / Excluded per criterion), as the Responses doc proposed and SL approved ('the table looks fine to me'). Cells checked against protocol v5 (Table 2) and the 320 included records: the draft exclusion 'AI tools used only for diagnosis or prediction' dropped (WiseMind, AI predictive-tool meta-analysis and depression-screening reviews are included); mental health focus covers stress, wellbeing, loneliness and substance use (all present among included records). No search note (SL, #64) and no 'catalogued not synthesized' deviation (SL, 29 Nov). Excluded cells give only rules stated in the protocol or report. Age-focus sentences kept in a paragraph under the table. Table left unnumbered so later table numbers do not change (table numbering is open point 8). New text in ASD-STE100 style.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #61 #64).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "insert_paragraph", "tracker": 61,
+     "after": "Time: Published between 2015 to 2026",
+     "ppr_from": "A rapid evidence review methodology with a descriptive analysis was adopted",
+     "keep_numbering": false,
+     "text": "The review used the WHO age range of 10 to 24 years (World Health Organization 1986). This range captured studies whose findings may transfer to interventions for young adults. Where the evidence allowed, the review focused on young adults aged 18 to 24. This is the launch and evaluation population of the intervention described in Section 1.2."},
+
+    {"op": "insert_paragraph", "tracker": 61,
+     "after": "Time: Published between 2015 to 2026",
+     "ppr_from": "Table 2. Regional distribution of evidence by review question", "ppr_from_occurrence": 2,
+     "keep_numbering": false,
+     "text": "Eligibility criteria for the review"},
+
+    {"op": "insert_table", "tracker": 61,
+     "after": "Eligibility criteria for the review",
+     "format_from": "Interpretive note",
+     "widths": [1700, 4300, 3666],
+     "header_fill": "D9E2F3",
+     "header": ["Criterion", "Included", "Excluded"],
+     "rows": [
+       ["Population",
+        "Young people aged about 10 to 24 years. Adult, mixed-age or unspecified populations, where the findings were relevant to young people (for example, reviews, methods papers, and evidence on design or safety).",
+        "None specified"],
+       ["Intervention and technology",
+        "Digital and AI-enabled mental health interventions: generative (LLM), rule-based and hybrid conversational agents, digital single-session interventions and mental health apps. Evidence on their evaluation, governance, referral pathways and outcome measures. AI tools for mental health screening, diagnosis or prediction.",
+        "Non-digital interventions"],
+       ["Mental health focus",
+        "Mental disorders or symptoms (for example, depression, anxiety, PTSD, eating disorders, psychological distress), mental wellbeing, stress, loneliness, substance use, and mental health care or psychotherapy",
+        "Records that address only physical health or health behaviors, with no mental health outcome or component"],
+       ["Context",
+        "Global. Evidence from South Africa, other sub-Saharan African countries and L&MICs was identified as a separate subset where reported.",
+        "None"],
+       ["Study and evidence type",
+        "Primary empirical studies, deployment-data analyses, methods and framework papers, regulatory and governance documents, and reviews (systematic, scoping and umbrella reviews, meta-analyses, reviews of reviews). Peer-reviewed and non-peer-reviewed records. Conference papers and preprints with primary empirical or methodological content.",
+        "Editorials, commentaries, opinion pieces and news articles"],
+       ["Outcomes",
+        "Any outcome relevant to the review questions",
+        "None"],
+       ["Time and language",
+        "Published from 2015 to 2026. English-language records. Non-English validation studies of mental health outcome measures in sub-Saharan African populations, where directly relevant.",
+        "Records published before 2015. Other non-English records."]
+     ]},
+
+    {"op": "delete_paragraph", "tracker": 61, "find": "Population: young people aged approximately 10 to 24 years"},
+    {"op": "delete_paragraph", "tracker": 61, "find": "Intervention: digital and AI-enabled mental health interventions, including"},
+    {"op": "delete_paragraph", "tracker": 61, "find": "Context: global, with evidence from South Africa"},
+    {"op": "delete_paragraph", "tracker": 61, "find": "Study design: Eligible evidence includes empirical primary studies"},
+    {"op": "delete_paragraph", "tracker": 61, "find": "Time: Published between 2015 to 2026"},
+
+    {"op": "reply", "tracker": 61,
+     "thread": "I actually think more detail would be helpful here",
+     "text": "Section 2.1 now gives the eligibility criteria in a table, with inclusion and exclusion rules for each criterion. (#61)"},
+    {"op": "reply", "tracker": 64,
+     "thread": "How was \"mental health\" operationalised for eligibility",
+     "text": "The mental health focus row in the new eligibility table states what was included and excluded. (#64)"}
+  ]
+}

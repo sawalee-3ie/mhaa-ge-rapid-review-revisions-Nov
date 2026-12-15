@@ -31,6 +31,14 @@ figure caption. It refuses if that image is used anywhere else in the report, or
 new image's shape differs, which would make Word stretch it. Image swaps are not
 tracked changes.
 
+`delete_paragraph` deletes a whole paragraph, text and paragraph mark, as a tracked
+deletion. `insert_table` inserts a tracked table after a paragraph (`after`). It copies the
+table properties from the table that holds the `format_from` text, and takes `widths` (in
+twentieths of a point), an optional bold `header` row with `header_fill`, and `rows`. Each
+row is marked as inserted, so rejecting the change removes the table. `ppr_from_occurrence`
+picks the Nth match of `ppr_from` (for example, to skip the table of contents). First used
+for #61 (`tools/plans/v19_tracker61_64.json`).
+
 Figure scripts live in `tools/figures/` (e.g. `figure4_effects.py`, which redraws Figure 4
 from values checked against the dataset).
 
