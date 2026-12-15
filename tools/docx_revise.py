@@ -577,6 +577,60 @@ class Reviser:
         self.report.append(f"[replace_image{self._tr(e)}] {part} next to '{e['caption']}' replaced by "
                            f"{Path(e['file']).name} ({nw}x{nh}; not a tracked change)")
 
+    def op_set_crop(self, e):
+        """Set the crop of the image next to a caption and resize its frame so the image is
+        not stretched. 'crop' gives percentages to cut from each side, e.g. {"t": 7.1};
+        sides left out are not cut. The width is kept and the height follows the image.
+        Not a tracked change (Word cannot track picture formatting)."""
+        a = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
+        wp = "{http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing}"
+        embed = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}embed"
+        cap, _, _ = self.locate(e["caption"], e.get("occurrence"), "caption")
+        sibs = list(cap.getparent())
+        i = sibs.index(cap)
+        drawing = None
+        for j in (i + 1, i + 2, i - 1, i - 2):
+            if 0 <= j < len(sibs):
+                ds = [d for d in sibs[j].iter(q("w:drawing")) if any(b.get(embed) for b in d.iter(a + "blip"))]
+                if ds:
+                    drawing = ds
+                    break
+        if not drawing or len(drawing) != 1:
+            raise EditError(f"expected one image next to {e['caption']!r}.")
+        d = drawing[0]
+        blip = next(b for b in d.iter(a + "blip") if b.get(embed))
+        rid = blip.get(embed)
+        rel = [r for r in self.pkg.xml("word/_rels/document.xml.rels") if r.get("Id") == rid][0]
+        target = rel.get("Target")
+        part = "word/" + target if not target.startswith("/") else target.lstrip("/")
+        pw, ph = self._png_size(self.pkg.raw(part))
+        crop = {k: float(v) for k, v in e.get("crop", {}).items()}
+        src = blip.getparent().find(a + "srcRect")
+        if src is None:
+            src = etree.Element(a + "srcRect")
+            blip.addnext(src)
+        before = dict(src.attrib)
+        src.attrib.clear()
+        for side in ("l", "t", "r", "b"):
+            if crop.get(side):
+                src.set(side, str(round(crop[side] * 1000)))
+        vw = pw * (1 - (crop.get("l", 0) + crop.get("r", 0)) / 100)
+        vh = ph * (1 - (crop.get("t", 0) + crop.get("b", 0)) / 100)
+        ext = d.find(".//" + wp + "extent")
+        cx = int(ext.get("cx"))
+        cy_old = int(ext.get("cy"))
+        cy = int(round(cx * vh / vw))
+        max_cy = int(e.get("max_height_emu", 0)) or None
+        if max_cy and cy > max_cy:
+            cx, cy = int(round(cx * max_cy / cy)), max_cy
+        ext.set("cx", str(cx)); ext.set("cy", str(cy))
+        for x in d.iter(a + "ext"):
+            if x.get("cx") is not None and x.get("cy") is not None:
+                x.set("cx", str(cx)); x.set("cy", str(cy))
+        self.report.append(f"[set_crop{self._tr(e)}] {part} next to '{e['caption']}': crop {before} -> "
+                           f"{dict(src.attrib)}; frame height {cy_old} -> {cy} EMU, width {cx} "
+                           "(not a tracked change)")
+
     @staticmethod
     def _set_bold(run, bold: bool):
         rpr = run.find(RPR)
@@ -750,7 +804,7 @@ class Reviser:
         ops = {"replace": self.op_replace, "delete": lambda e: self.op_replace(e, delete_only=True),
                "insert": self.op_insert, "insert_paragraph": self.op_insert_paragraph,
                "reply": self.op_reply, "resolve": self.op_resolve,
-               "replace_image": self.op_replace_image,
+               "replace_image": self.op_replace_image, "set_crop": self.op_set_crop,
                "delete_paragraph": self.op_delete_paragraph, "insert_table": self.op_insert_table}
         errors = 0
         for i, e in enumerate(edits, 1):

@@ -1,0 +1,29 @@
+{
+  "_note": "Tracker #145 follow-up (SP, 15 Dec 2026): the six RQ 1a field counts that were 1-5 higher than the v6 dataset are corrected everywhere they appear (4.1, 5.1, 5.3 Table 3, 5.4 Table 4). Dataset counts = non-empty '1a.N value' cells in sheet '1a' of the v6 workbook (the same basis on which the other six 4.1 counts match): 1a.2 effects by domain 81, 1a.6 mid-session attrition 120, 1a.8 user experience 229, 1a.9 engagement definitions 156, 1a.11 return visits 49, 1a.12 variation 197. Unchanged look-alikes: 3.2 'mixed-methods (n=50)' and 'online (n=122)' (other fields); 4.7 '234 described comparator products' (1d); '202 adults' and '83 undergraduate students' (sample sizes in the #145 table). No figure shows these counts. Also fixes the crops of the two redrawn figures, which still used the crop of the original images: Figure 4 now hides only the title and subtitle (repeated by the caption) and shows the full footnote; Figure 9 is shown uncropped (its footnote has the #129 subscale note). Image formatting is not tracked.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19 (with #145 counts).docx",
+  "author": "SP",
+  "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 145, "find": "acceptability themes (n = 234)", "with": "acceptability themes (n = 229)"},
+    {"op": "replace", "tracker": 145, "find": "experiences and outcomes (n = 202)", "with": "experiences and outcomes (n = 197)"},
+    {"op": "replace", "tracker": 145, "find": "engagement definitions (n = 157)", "with": "engagement definitions (n = 156)"},
+    {"op": "replace", "tracker": 145, "find": "83 reported effects by mental health outcome domain", "with": "81 reported effects by mental health outcome domain"},
+    {"op": "replace", "tracker": 145, "find": "mid-session attrition (n = 122)", "with": "mid-session attrition (n = 120)"},
+    {"op": "replace", "tracker": 145, "find": "patterns (n = 50)", "with": "patterns (n = 49)"},
+    {"op": "replace", "tracker": 145, "find": "Across 122 records reporting attrition detail", "with": "Across 120 records reporting attrition detail"},
+    {"op": "replace", "tracker": 145, "find": "Across 234 studies, the positive themes", "with": "Across 229 studies, the positive themes"},
+    {"op": "replace", "tracker": 145, "find": "inconsistently across 157 records", "with": "inconsistently across 156 records"},
+    {"op": "replace", "tracker": 145, "find": "Return-visit evidence (n = 50)", "with": "Return-visit evidence (n = 49)"},
+    {"op": "replace", "tracker": 145, "find": "positive themes across 234 records, the South African", "with": "positive themes across 229 records, the South African"},
+    {"op": "replace", "tracker": 145, "find": "onboarding across 122 records", "with": "onboarding across 120 records"},
+    {"op": "replace", "tracker": 145, "find": "positive themes across 234 records. Named-agent", "with": "positive themes across 229 records. Named-agent"},
+    {"op": "replace", "tracker": 145, "find": "202 records reported variation", "with": "197 records reported variation"},
+    {"op": "replace", "tracker": 145, "find": "engagement across 157 records", "with": "engagement across 156 records"},
+
+    {"op": "set_crop", "tracker": 81, "caption": "Figure 4: Effects of comparable digital mental health interventions", "occurrence": 2,
+     "crop": {"t": 7.1}},
+    {"op": "set_crop", "tracker": 129, "caption": "Figure 9: Measurements at a glance, by outcome domain", "occurrence": 2,
+     "crop": {}}
+  ]
+}
