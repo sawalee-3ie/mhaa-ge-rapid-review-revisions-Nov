@@ -1,0 +1,16 @@
+{
+  "_note": "SP, 16 Dec 2026: 3.3 'other L&MIC' and 'HIC/global' paragraphs updated from a rerun of Dataset/Archive/Section 3.3 Geographic/2.section_3_3_generate_other_lmic_hic_descriptions.R on the v7 dataset (scratch copy; inputs from the v7 rerun of script 1; archived outputs not touched). The manual override that moves MXITFJ4G (Canadian position paper coded Other SSA) to HIC/global was switched off, so the groups match Tables 3 and 4 (240 / 60). Other L&MIC 60 (was 51), connectivity 20 (unchanged), human support or system integration 27 (was 22); HIC/global 240 (was 249), GenAI 85 (87), chatbot RCTs 27 (28), youth 15 (16), active, minimal or usual-care comparator 19 (20), follow-up 8 (9), brief or single-session 5 (unchanged).",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_sec33_counts_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "replace", "find": "Fifty-one", "context": "Fifty-one unique records focused on or covered evidence from other L&MICs", "with": "Sixty"},
+    {"op": "replace", "find": "22", "context": "while 22 described human support, referral pathways", "with": "27"},
+    {"op": "replace", "find": "Two hundred and forty-nine", "context": "Two hundred and forty-nine unique records were classified as HICs", "with": "Two hundred and forty"},
+    {"op": "replace", "find": "87", "context": "87 records were classified as GenAI-specific and 28 as chatbot RCTs; 16 involved adolescent or youth populations, 20 used active", "with": "85"},
+    {"op": "replace", "find": "28", "context": "GenAI-specific and 28 as chatbot RCTs", "with": "27"},
+    {"op": "replace", "find": "16", "context": "chatbot RCTs; 16 involved adolescent", "with": "15"},
+    {"op": "replace", "find": "20", "context": "youth populations, 20 used active", "with": "19"},
+    {"op": "replace", "find": "nine", "context": "nine reported follow-up trajectories", "with": "eight"}
+  ]
+}
