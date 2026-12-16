@@ -2,6 +2,10 @@
 
 | File | What it is |
 |---|---|
+| `JMIR_rapid_review_manuscript_v2.2.docx` | **Current manuscript (16 Dec 2026).** Built from `manuscript_source_v2.txt` and `tools/v19_text_dump_16dec.md` (v19 as of 16 Dec). See 'Changes in v2' below. v1 is kept unchanged. |
+| `manuscript_source_v2.txt` | Text source for v2.2. `manuscript_source.txt` is the v1 source, kept unchanged. |
+| `tools/v19_text_dump_16dec.md` | v19 text (tracked changes accepted) as of 16 Dec. The reference list comes from this file. |
+| `tools/figure1_prisma_v2.py`, `figures/*_v2.png` | Figure 1 with 321 studies and 327 reports and a box for the report added during revision; Figures 2, 3 and 5 copied from the regenerated report figures (`tools/figures/*_v19_tracker166.png`). Figures 4 and 6 are unchanged. |
 | `JMIR_rapid_review_manuscript_v1.docx` | Manuscript: title page, structured abstract (BOMRC, about 445 words), keywords, IMRD body, back matter and numbered JMIR-style references. |
 | `JMIR_Multimedia_Appendices_1-3_v1.docx` | Appendix 1: PRISMA-ScR and PRISMA-S checklists. Appendix 2: search strategies. Appendix 3: extraction fields. |
 | Appendix 4 | Use `Report-revision/Supplementary file 1 - Characteristics of included records.xlsx`. |
@@ -18,3 +22,15 @@ python Journal-version/tools/build_manuscript.py Journal-version/manuscript_sour
 Citations in the source are written `{Surname Year}` (`{Surname Year~title words}` when one author has several entries in one year). They are numbered in the order they first appear.
 
 The journal-version decisions from the main README apply: the title, abstract and Introduction are neutral; MHAA is named once (Methods, as the commissioning context); there are no MHAA-specific tables (report Tables 1, 4, 5 and 6 are dropped, and Table 3 is generalized as Table 4); Girl Effect is named only in Funding and Acknowledgments. Search the .docx for `[TO` to find the open items.
+
+## Changes in v2 (16 Dec 2026, SP)
+
+v1 was built from v19 as of 15 Dec, 06:13. v2 brings in the report changes made after that, adapted for a general journal readership (no MHAA-specific allowances such as the 35% attrition figure or the 0.30 SD MDE):
+
+- **Zhang et al. 2025 added as an included record (#166):** 321 studies and 327 reports; all counts and percentages in the abstract, Results, Table 2 and Discussion; Zhang in the meta-analyses paragraph (0.30 across 14 trials, only depression significant), the 'small to moderate' list, RQ 1b (social versus task-focused chatbots; human assistance did not change the effect), RQ 1d (anticipated risks; recommended safeguards) and Limitations; the old `[TO CHECK]` note on #166 removed. The other Zhang 2025 (the guided GPT-4 trial) is now cited as `{Zhang 2025~Optimizing Academic Engagement}`. Table 2 study designs now list systematic reviews with meta-analysis (29), as they now outnumber RCTs (28).
+- **Moore et al. 2026 (context):** Introduction (general-purpose chatbot use and reported harms); Discussion (trial design can hide safety outcomes; safety tests may not transfer between cultures and languages; a new Future Research paragraph on crisis response, the untested hand-over, and chat-log de-identification).
+- **Group 2 (16 Dec), in general form:** Table 4 adds distress tolerance as a candidate skill (labelled as expert advice, not review evidence), the limits of cognitive restructuring in one session, the hand-over to crisis support without ending the conversation (Shankar et al. 2026), and fixed-set re-testing with an incident register; a new paragraph after Table 4 on attrition allowance (median 23%, range 0%-90%), subgroup monitoring, and the most active feasible comparator.
+- **Schleider et al. 2025:** pages 279-303 added (manual entry in `tools/build_manuscript.py`).
+- **Figure 2 note:** now says 43 unmapped records, as the map shows (v1 and the report note say 44).
+- **Abstract:** 451 words including labels.
+- South Africa stays an example setting (SP decided on 16 Dec to keep it as a case setting in the report).
