@@ -144,7 +144,7 @@ The 2 open tracker items (#60, #164; 16 Dec), with options and recommendations, 
 
 1. **Screening details (#60):** the run length used as the stopping rule; whether any of the 200 QA records were included; whether the protocol planned recall-based stopping (if so, the stopping rule is a deviation to state in 2.3); the EPPI export totals 1,848 (1,150 + 405 + 293) vs 1,846 in the report.
 2. **South Africa scene-setting in 1.1:** cited paragraph added 30 Nov (treatment gap; young people's burden). Still possible: a language sentence (Census 2022 home languages: isiZulu 24.4%, isiXhosa 16.3%, English about 8.7%; Statistics South Africa 2025, *Cultural Dynamics in South Africa*, Report 03-01-84), once that report is in `Dataset/` and the figures are checked.
-3. **WHO 1986:** confirm on WHO IRIS that Technical Report Series 731 defines young people as 10–24 and adolescents as 10–19.
+3. **WHO 1986:** SP confirmed (16 Dec) that Technical Report Series 731 defines young people as 10–24, as footnote 1 and 2.1 state. The adolescent range (10–19), which the report cites to the same source, was not separately confirmed.
 4. **Table 1 legend:** resolved 15 Dec (#47, #50). The colour column was kept and relabelled; the ratings were not re-rated.
 5. **Eligibility table (#61):** inserted 15 Dec. If SL or the screening team know of an age or context rule applied at screening, the 'None specified' / 'None' cells need updating.
 6. **Annex A, "Sensitivity of downstream numbers":** resolved 16 Dec (#45). It now says the MDE and the 35% assumption were checked against the completed extraction.
