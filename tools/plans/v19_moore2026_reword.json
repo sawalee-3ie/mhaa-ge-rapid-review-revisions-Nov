@@ -1,0 +1,16 @@
+{
+  "_note": "SP, 16 Dec 2026: rewords the 5.5 sentence that linked Moore et al. 2026 to the Section 4.7 hand-over recommendation, so that it states the Shankar et al. 2026 evidence and the untested gap correctly. The two chat-log sentences move to their own paragraph, to keep each paragraph at six sentences or fewer. All text changed here is SP's own insertion from tools/plans/v19_moore2026.json.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_moore2026_reword_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "replace",
+     "find": "This applies to the recommendation in Section 4.7 to hand over to crisis support without ending the conversation.",
+     "with": "Section 4.7 recommends a hand-over to crisis support without ending the conversation, because abrupt endings harmed users (Shankar et al. 2026). How long a chatbot should continue after a hand-over, and who is responsible for the user, has not been tested (Moore et al. 2026)."},
+    {"op": "delete",
+     "find": " Chat logs can show risk signals and help to evaluate safeguards. However, automated removal of personal details from chat text is not reliable, so access to logs needs controls that match how sensitive each use is (Moore et al. 2026)."},
+    {"op": "insert_paragraph",
+     "after": "There is also no agreed standard for how a chatbot should respond to a user in crisis.",
+     "text": "Chat logs can show risk signals and help to evaluate safeguards. However, automated removal of personal details from chat text is not reliable, so access to logs needs controls that match how sensitive each use is (Moore et al. 2026)."}
+  ]
+}
