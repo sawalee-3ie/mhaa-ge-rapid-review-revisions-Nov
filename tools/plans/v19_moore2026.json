@@ -1,0 +1,27 @@
+{
+  "_note": "SP, 16 Dec 2026: Moore et al. 2026, 'Open Problems in Chatbots and Mental Health' (arXiv:2611.10997; PDF in Report-revision/), cited as context in the Introduction (1.1) and Discussion (5.2, 5.4, 5.5) only. Published after the search, so not an included record (as for #165). Already in Other references and cited once in 5.5 by SL; the new text adds points not yet in the report. Not a reviewer comment, so no tracker item and no reply.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_moore2026_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "insert",
+     "anchor": "(Head 2025; Wu et al. 2026; Vogt et al. 2025).",
+     "context": "which may be particularly harmful for vulnerable users (Head 2025; Wu et al. 2026; Vogt et al. 2025).",
+     "position": "after",
+     "text": " Some people also start to use a general-purpose chatbot for emotional support during other tasks, without a plan to look for help (Moore et al. 2026). Reported harms of this use include delusional beliefs that become stronger during conversations and mental health crises that become worse. Researchers do not yet know how frequent these harms are, or whether chatbot use causes them (Moore et al. 2026)."},
+
+    {"op": "insert",
+     "anchor": "rather than the rate a new intervention would meet.",
+     "position": "after",
+     "text": " Results of safety tests may also not transfer between cultures and languages. The way users express distress, the chatbot responses and the automated ratings of those responses can all change with the context (Moore et al. 2026)."},
+
+    {"op": "insert",
+     "anchor": "so they are candidates for local validation rather than settled choices.",
+     "position": "after",
+     "text": " Trial design can also hide safety outcomes. Trials that exclude people at risk of suicide, or that need parental consent, can recruit fewer of the high-risk users in whom harms are concentrated (Moore et al. 2026). The same authors recommend a balance between targeted recruitment of rare high-risk cases and representative sampling. They also recommend that studies link measures of chatbot behavior to validated outcomes, such as suicide attempts, hospital admission and emergency care."},
+
+    {"op": "insert_paragraph",
+     "after": "although safety outcomes were not formally assessed and there was no control group (Sharp et al. 2026).",
+     "text": "There is also no agreed standard for how a chatbot should respond to a user in crisis. OpenAI's policy says that its chatbots should not end a mental health conversation, as guidance for trained crisis responders recommends. No published data support this practice for chatbots, and chatbots are not trained crisis responders (Moore et al. 2026). This applies to the recommendation in Section 4.7 to hand over to crisis support without ending the conversation. Chat logs can show risk signals and help to evaluate safeguards. However, automated removal of personal details from chat text is not reliable, so access to logs needs controls that match how sensitive each use is (Moore et al. 2026)."}
+  ]
+}
