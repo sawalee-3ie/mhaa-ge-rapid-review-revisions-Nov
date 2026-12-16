@@ -25,17 +25,15 @@ Details are in the README and the tracker.
 
 ## 1. You decide
 
-### #164 (framing): three remaining points
+### #164 (framing): two remaining points
 Already done: abstract commissioning sentence removed; 1.2 commissioning sentence kept;
-neutral title, header and executive summary.
+neutral title, header and executive summary; South Africa kept as a case setting (SP,
+16 Dec; abstract Objective and 1.1, no change to the report).
 
-1. **South Africa as a case setting** (abstract Objective, 1.1). Keep "using South Africa as
-   a case setting" as SL wrote it, or remove it. Recommended: keep. It explains the South
-   Africa focus without naming MHAA.
-2. **Funder-role statement** in "About this report". Add only if true: "Girl Effect staff
+1. **Funder-role statement** in "About this report". Add only if true: "Girl Effect staff
    commented on drafts. The authors had final responsibility for the design, analysis,
    interpretation and the decision to publish."
-3. **Gemma Sharp's involvement** in screening or extracting her own studies (Sharp et al.
+2. **Gemma Sharp's involvement** in screening or extracting her own studies (Sharp et al.
    2025a, 2025b). You or SL to confirm. If she was not involved, add "She was not involved
    in screening or extracting her own studies" to the competing-interests line.
 
@@ -91,7 +89,7 @@ it and that it was added during revision. SL to verify the 6 Review-queue rows i
 
 ## Suggested order
 
-1. Decide the three #164 points and the internal notes.
+1. Decide the two #164 points and the internal notes.
 2. Ask SL for the #60 EPPI checks and to verify the Zhang extraction (v7 Review queue), and
    add the Group 3 PDFs.
 3. Before circulating: the README open points.
