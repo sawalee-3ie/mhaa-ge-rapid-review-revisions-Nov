@@ -44,7 +44,7 @@ neutral title, header and executive summary; South Africa kept as a case setting
 - **Girl Effect description (#7):** the report has no one-line description of Girl Effect.
   If you want one in 1.2, ask Girl Effect for their preferred wording.
 - **README open points:** table renumbering, missing references (Ali et al. 2025, Heinz et
-  al. 2025, Schleider et al. 2025 details), Annex B wording, WHO 1986 check, accepting
+  al. 2025; Schleider et al. 2025 pages added 16 Dec), Annex B wording, WHO 1986 check, accepting
   changes and refreshing fields.
 
 ---

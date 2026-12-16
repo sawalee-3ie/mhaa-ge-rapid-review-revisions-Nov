@@ -1,0 +1,12 @@
+{
+  "_note": "SP, 16 Dec 2026: adds the page range to the Schleider et al. 2025 reference (Annual Review of Clinical Psychology 21: 279-303, given by SP). README open point 7.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_ref_schleider2025_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "insert",
+     "anchor": "Annual Review of Clinical Psychology 21", "position": "after",
+     "context": "Meta-Analyses’. Annual Review of Clinical Psychology 21. https://doi.org/10.1146/annurev-clinpsy",
+     "text": ": 279–303"}
+  ]
+}
