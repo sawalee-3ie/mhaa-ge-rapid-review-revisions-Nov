@@ -1,0 +1,29 @@
+{
+  "_note": "SP, 16 Dec 2026: tables renumbered in document order (exec summary 1, eligibility 2, characteristics 3, regional 4, comparative studies 5, cross-cutting 6, design 7, evaluation 8, safeguarding 9; Annex B checklists B1 and B2) with in-text references; illustrative example boxes numbered in document order; 4.3/4.5/4.7 denominators changed from 327 (reports) to 321 (records); Figure 2 note 44 -> 43 unmapped (the map shows 43); 3.3 table note explains why its totals differ slightly from Section 4. The List of tables is a TOC field and is not edited here.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_tables_totals_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "insert", "anchor": "Eligibility criteria for the review", "position": "before", "text": "Table 2. "},
+    {"op": "replace", "find": "Table 1.", "context": "Table 1. Characteristics of the included evidence", "occurrence": 2, "with": "Table 3."},
+    {"op": "replace", "find": "Table 2.", "context": "Table 2. Regional distribution of evidence by review question", "occurrence": 2, "with": "Table 4."},
+    {"op": "insert", "anchor": "Comparative primary studies of chatbot effectiveness", "position": "before", "text": "Table 5. "},
+    {"op": "replace", "find": "Table 3.", "context": "Table 3. Cross-cutting implications for MHAA decisions", "occurrence": 2, "with": "Table 6."},
+    {"op": "replace", "find": "Table 4.", "context": "Table 4. Design parameters for MHAA", "occurrence": 2, "with": "Table 7."},
+    {"op": "replace", "find": "Table 5.", "context": "Table 5. Parameters for the evaluation protocol", "occurrence": 2, "with": "Table 8."},
+    {"op": "replace", "find": "Table 6.", "context": "Table 6. Safeguarding, ethics, and regulatory considerations", "occurrence": 2, "with": "Table 9."},
+    {"op": "replace", "find": "Table A 1.", "context": "Table A 1. PRISMA-ScR Checklist Template", "with": "Table B1."},
+    {"op": "replace", "find": "Table A 2. PRIMSA-S", "with": "Table B2. PRISMA-S"},
+    {"op": "replace", "find": "Table 5", "context": "within the range in Table 5 (0.15 to 0.30)", "with": "Table 8"},
+    {"op": "replace", "find": "Tables 3 and 4", "context": "Tables 3 and 4 therefore rate the evidence", "with": "Tables 6 and 7"},
+    {"op": "replace", "find": "Illustrative example 2.", "context": "Illustrative example 2. What a typical effect looks like over time", "with": "Illustrative example 1."},
+    {"op": "replace", "find": "Illustrative example 1.", "context": "Illustrative example 1. When uptake fails", "with": "Illustrative example 2."},
+    {"op": "replace", "find": "327", "context": "Sixty-eight of the 327 included records", "with": "321"},
+    {"op": "replace", "find": "327", "context": "Of the 327 included records, 268 contributed", "with": "321"},
+    {"op": "replace", "find": "327", "context": "Of the 327 included records, 300 contributed", "with": "321"},
+    {"op": "replace", "find": "44", "context": "44 records had no mappable country data", "with": "43"},
+    {"op": "replace", "find": "using baseline field base.", "occurrence": 1, "with": "using the country field of the baseline extraction."},
+    {"op": "replace", "find": "using baseline field base.", "occurrence": 1, "with": "using the country field of the baseline extraction."},
+    {"op": "insert", "anchor": "rather than the number of studies conducted in South Africa.", "position": "after", "text": " The totals count records with a regional classification in each stream. They can differ slightly from the counts in Section 4, which come from each stream's own analysis."}
+  ]
+}
