@@ -2,7 +2,7 @@
 
 | File | What it is |
 |---|---|
-| `JMIR_rapid_review_manuscript_v2.5.docx` | **Current manuscript (16 Dec 2026).** Built from `manuscript_source_v2.txt` and `tools/v19_text_dump_16dec.md` (v19 as of 16 Dec). See 'Changes in v2' below. v2.3 added #111, #138 and #150 to v2.2; v2.4 added #147; v2.5 adds the full Ali et al. 2025 reference and drops 'particularly from Africa' from the Introduction (the paper does not mention Africa). v1, v2.2, v2.3 and v2.4 are kept unchanged. |
+| `JMIR_rapid_review_manuscript_v2.6.docx` | **Current manuscript (16 Dec 2026).** Built from `manuscript_source_v2.txt` and `tools/v19_text_dump_16dec.md` (v19 as of 16 Dec). See 'Changes in v2' below. v2.3 added #111, #138 and #150 to v2.2; v2.4 added #147; v2.5 adds the full Ali et al. 2025 reference and drops 'particularly from Africa' from the Introduction (the paper does not mention Africa); v2.6 uses dataset v8 (MXITFJ4G recoded from other sub-Saharan Africa to high-income or global): abstract 241/321 and Table 1 geography 241 (75.1) and 14 (4.4). v1 and v2.2–v2.5 are kept unchanged. |
 | `manuscript_source_v2.txt` | Text source for v2.2. `manuscript_source.txt` is the v1 source, kept unchanged. |
 | `tools/v19_text_dump_16dec.md` | v19 text (tracked changes accepted) as of 16 Dec. The reference list comes from this file. |
 | `tools/figure1_prisma_v2.py`, `figures/*_v2.png` | Figure 1 with 321 studies and 327 reports and a box for the report added during revision; Figures 2, 3 and 5 copied from the regenerated report figures (`tools/figures/*_v19_tracker166.png`). Figures 4 and 6 are unchanged. |
