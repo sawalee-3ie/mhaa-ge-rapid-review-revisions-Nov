@@ -350,6 +350,75 @@ class Reviser:
             self.place_after(last_wrap, self.make_ins(e["with"], first_run))
         self.log(e, before_text, self.ptext(p))
 
+    def op_replace_textbox(self, e):
+        """Tracked replacement inside a text box, in every copy of it (drawing and fallback).
+
+        {"op": "replace_textbox", "box": "text that identifies the box", "find": "(n = 320)",
+         "with": "(n = 321)"}. "find" must occur once in each matching box. Only run text is
+        changed; drawing attributes (e.g. o:gfxdata) are not touched.
+        """
+        boxes = []
+        for tx in self.body.iter(q("w:txbxContent")):
+            text = "".join(self.ptext(p) for p in tx.iter(P))
+            if norm(e["box"]) in norm(text):
+                boxes.append(tx)
+        if not boxes:
+            raise EditError(f"no text box contains {e['box']!r}.")
+        for tx in boxes:
+            hits = []
+            for p in tx.iter(P):
+                t = norm(self.ptext(p))
+                i = t.find(norm(e["find"]))
+                while i != -1:
+                    hits.append((p, i))
+                    i = t.find(norm(e["find"]), i + 1)
+            if len(hits) != 1:
+                raise EditError(f"{e['find']!r} occurs {len(hits)} time(s) in a box with {e['box']!r}.")
+            p, s = hits[0]
+            end = s + len(e["find"])
+            before_text = self.ptext(p)
+            self.explode_runs(p)
+            self.split_at(p, s)
+            self.split_at(p, end)
+            runs, _, _ = self.runs_between(p, s, end)
+            if not runs:
+                raise EditError("nothing to change at the matched place.")
+            first_run = runs[0][0]
+            last_wrap = self.delete_runs(runs)
+            self.place_after(last_wrap, self.make_ins(e["with"], first_run))
+            self.log(e, before_text, self.ptext(p))
+
+    def op_replace_cell(self, e):
+        """Tracked replacement of a whole table-cell value, chosen by row label and column.
+
+        {"op": "replace_cell", "row": "RQ 1a. Effectiveness & engagement", "col": 3,
+         "find": "52", "with": "53"}. "row" must identify exactly one table row; "col" counts
+        from 0; the cell must contain exactly one paragraph whose text is "find".
+        """
+        rows = [tr for tr in self.body.iter(q("w:tr"))
+                if norm(e["row"]) in norm("".join(self.ptext(p) for p in tr.iter(P)))]
+        if len(rows) != 1:
+            raise EditError(f"row {e['row']!r} matches {len(rows)} table rows.")
+        tcs = rows[0].findall(q("w:tc"))
+        if e["col"] >= len(tcs):
+            raise EditError(f"row has {len(tcs)} cells; col {e['col']} requested.")
+        hits = [p for p in tcs[e["col"]].iter(P) if norm(self.ptext(p)).strip() == norm(e["find"])]
+        if len(hits) != 1:
+            raise EditError(f"cell text is not {e['find']!r}.")
+        p = hits[0]
+        text = norm(self.ptext(p))
+        s = text.find(norm(e["find"]))
+        end = s + len(e["find"])
+        before_text = self.ptext(p)
+        self.explode_runs(p)
+        self.split_at(p, s)
+        self.split_at(p, end)
+        runs, _, _ = self.runs_between(p, s, end)
+        first_run = runs[0][0]
+        last_wrap = self.delete_runs(runs)
+        self.place_after(last_wrap, self.make_ins(e["with"], first_run))
+        self.log(e, before_text, self.ptext(p))
+
     def op_delete_paragraph(self, e):
         """Delete a whole paragraph (text and paragraph mark) as one tracked deletion."""
         p, _, _ = self.locate(e["find"], e.get("occurrence"), "find")
@@ -805,6 +874,7 @@ class Reviser:
                "insert": self.op_insert, "insert_paragraph": self.op_insert_paragraph,
                "reply": self.op_reply, "resolve": self.op_resolve,
                "replace_image": self.op_replace_image, "set_crop": self.op_set_crop,
+               "replace_textbox": self.op_replace_textbox, "replace_cell": self.op_replace_cell,
                "delete_paragraph": self.op_delete_paragraph, "insert_table": self.op_insert_table}
         errors = 0
         for i, e in enumerate(edits, 1):

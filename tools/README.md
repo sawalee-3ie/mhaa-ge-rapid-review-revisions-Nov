@@ -31,6 +31,11 @@ figure caption. It refuses if that image is used anywhere else in the report, or
 new image's shape differs, which would make Word stretch it. Image swaps are not
 tracked changes.
 
+`replace_textbox` (16 Dec) makes a tracked replacement in every text box that contains
+the `box` text, so Figure 1's drawing and fallback copies both change; `find` must occur
+once in each box. `replace_cell` (16 Dec) changes one table cell: `row` is the text that
+identifies exactly one row, `col` counts from 0, and the cell text must equal `find`.
+
 `delete_paragraph` deletes a whole paragraph, text and paragraph mark, as a tracked
 deletion. `insert_table` inserts a tracked table after a paragraph (`after`). It copies the
 table properties from the table that holds the `format_from` text, and takes `widths` (in

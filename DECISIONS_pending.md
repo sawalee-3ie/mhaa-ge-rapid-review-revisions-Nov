@@ -4,7 +4,7 @@ This file lists the tracker items that are still open, grouped by who has to act
 Tracker numbers are as in `Report-revision/RR_tracked_revision_log_Nov-24-2026.csv`.
 The full reviewer comments and draft responses are in the Responses doc (Part A).
 
-**7 items are open:** 4 Held (#111, #138, #147, #166) and 3 Applied - partly (#60, #150,
+**6 items are open:** 3 Held (#111, #138, #147) and 3 Applied - partly (#60, #150,
 #164). To act on an item, reply with the item number and your choice. Each change is made
 as before: tracked in v19 (author SP), a reply in the thread, and the final response in
 both trackers.
@@ -14,11 +14,12 @@ both trackers.
 | 1. You decide | #164 | SP |
 | 2. Implications for Girl Effect's evaluation and design | Done 16 Dec | (none) |
 | 3. Source PDFs needed | #111, #138, #150, #147 | SP or SL (PDF access) |
-| 4. SL or EPPI-Reviewer | #60, #166 | SL |
+| 4. SL or EPPI-Reviewer | #60 | SL |
 
 **Closed from this file:** on 15 Dec, #52, #68, #93, #99, #108, #132, #139, #145 (including
 the six 4.1 count corrections) and #151; on 16 Dec, the whole of Group 2 (#9, #45, #48,
-#96, #115, #116, #134, #140, #144, #152, #157). Details are in the README and the tracker.
+#96, #115, #116, #134, #140, #144, #152, #157) and #166 (Zhang et al. 2025 added, Option A).
+Details are in the README and the tracker.
 
 ---
 
@@ -80,25 +81,17 @@ Confirm from EPPI-Reviewer: the run length used as the stopping rule; whether an
 deviation (protocol v5, Appendix D, says it was pre-specified, so it is a deviation if it
 was not met); the export total 1,848 vs 1,846 in the report.
 
-### #166: Zhang et al. 2025
-PDF checked (15 Dec): a systematic review and meta-analysis of generative or hybrid AI
-chatbots (search to March 2025; 14-RCT meta-analysis, ES = 0.30, 95% CI 0.004 to 0.59,
-P = .047). It meets the 2.1 eligibility criteria, so it was probably missed.
-
-Check its screening decision in EPPI-Reviewer (excluded, unscreened among the 293, or a
-duplicate). Then choose:
-- **A.** Add it as an included record, as for #162 (extraction, counts, Figure 4, #16
-  wording).
-- **B.** Cite it as context only in 5.1 and Limitations, as for the post-search papers
-  (#165), and soften the #16 sentence.
-
-Either way, the #16 sentence in 4.1 ("the only generative AI-specific pooled estimates
-were not significant") must change.
+### #166: Zhang et al. 2025 (done 16 Dec)
+Option A applied: added as an included record (dataset v7, record ZHANGMA1), as for #162.
+The report now has 321 studies and 327 reports, and the #16 wording was changed. The
+EPPI-Reviewer screening decision was not checked; 3.1 states that the searches retrieved
+it and that it was added during revision. SL to verify the 6 Review-queue rows in v7.
 
 ---
 
 ## Suggested order
 
 1. Decide the three #164 points and the internal notes.
-2. Ask SL for the Group 4 EPPI checks, and add the Group 3 PDFs.
+2. Ask SL for the #60 EPPI checks and to verify the Zhang extraction (v7 Review queue), and
+   add the Group 3 PDFs.
 3. Before circulating: the README open points.
