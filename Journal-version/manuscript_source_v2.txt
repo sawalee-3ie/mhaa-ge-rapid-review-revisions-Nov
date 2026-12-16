@@ -119,7 +119,7 @@ Almost all records (300/321, 93.5%) concerned chatbots or conversational agents:
 | Intervention | Generative AI or LLM chatbot: 133 (41.4); chatbot, architecture not reported or varied: 82 (25.5); hybrid chatbot: 43 (13.4); rule-based chatbot: 42 (13.1) |
 | Setting | Online: 122 (38.0); mixed settings: 88 (27.4); not reported: 66 (20.6) |
 | Delivery channel^a^ | Mobile app: 112 (34.9); web or browser: 103 (32.1); social or messaging platform: 88 (27.4); WhatsApp: 31 (9.7); SMS or USSD: 27 (8.4) |
-| Sponsor or declared interest | Industry or commercial sponsor: 45 (14.0); government or public sponsor: 33 (10.3); no conflict declared: 189 (58.9); declared interest or relationship: 38 (11.8) |
+| Sponsor or declared interest | Industry or commercial sponsor: 45 (14.0); government or public sponsor: 33 (10.3); no conflict declared: 181 (56.4); declared interest or relationship: 75 (23.4) |
 @END
 @NOTE ^a^Categories are not mutually exclusive. LMIC: low- and middle-income country; LLM: large language model; RCT: randomized controlled trial; SMS: short message service; USSD: unstructured supplementary service data.
 
@@ -178,7 +178,7 @@ Of the 62 records that reported an effect estimate for a primary mental health o
 
 ## Intervention Design (RQ 1b)
 
-We identified 309 records relevant to this question, including 115 evidence syntheses, 79 qualitative or mixed methods records, and 57 primary quantitative records. By orchestration architecture, 81 records concerned generative AI, 73 rule-based or deterministic systems, and 26 hybrid systems. The remaining 129 used AI or natural language processing of unclear architecture (57), several architectures (31), or other or unclear approaches (41). These counts come from the architecture field extracted for this question, so they differ from the intervention-type counts in Table 2. Chatbots were covered in 250 records, most often with text-based interaction (189 records). CBT was the most frequently reported therapeutic approach (172 records), followed by mindfulness (94) and psychoeducation (60) (Figure 5). Frequency does not show effectiveness.
+We identified 309 records relevant to this question, including 115 evidence syntheses, 79 qualitative or mixed methods records, and 57 primary quantitative records. By orchestration architecture, 81 records concerned generative AI, 73 rule-based or deterministic systems, and 26 hybrid systems. The remaining 129 used AI or natural language processing of unclear architecture (57), several architectures (31), or other or unclear approaches (41). These counts come from the architecture field extracted for this question, so they differ from the intervention-type counts in Table 2. Chatbots were covered in 250 records. Text was the most common mode of interaction (251 records). CBT was the most frequently reported therapeutic approach (172 records), followed by mindfulness (94) and psychoeducation (60) (Figure 5). Frequency does not show effectiveness.
 
 @FIGURE figures/figure5_approaches_v2.png | Figure 5. Number of records that reported each therapeutic approach. | Categories are not mutually exclusive. One record can report more than 1 therapeutic approach. Frequency does not show effectiveness.
 

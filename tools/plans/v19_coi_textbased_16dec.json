@@ -1,0 +1,11 @@
+{
+  "_note": "SP, 16 Dec 2026: two counts rerun on dataset v8 with corrected rules (scratch copies of the archived R scripts). (1) Table 3 declared interest: the 3.2 rule classed any declaration with 'no conflict' wording as no conflict, even when it named an interest for some authors. With named interests checked first (and plain 'None'/'no known competing' statements counted as no conflict), no conflict declared = 181 (56.4%) and declared interest or relationship = 75 (23.4%); all 52 records that changed were read. (2) 4.2 text-based interaction: the RQ 1b rule matched only 'text-based', 'free-text', 'typed input' and 'written interaction'. Widened to any 'text' in the modality field (not 'speech-to-text', 'text-to-speech' or 'not further specified'): 251 of 309 records (was 189). All 63 added records were read.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_coi_textbased_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "replace", "find": "189 (58.9%)", "context": "No conflict declared: 189 (58.9%)", "with": "181 (56.4%)"},
+    {"op": "replace", "find": "38 (11.8%)", "context": "Declared interest or relationship: 38 (11.8%)", "with": "75 (23.4%)"},
+    {"op": "replace", "find": ", most commonly using text-based interaction (189 records).", "with": ". Text was the most common mode of interaction (251 records)."}
+  ]
+}
