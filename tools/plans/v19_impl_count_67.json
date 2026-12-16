@@ -1,0 +1,11 @@
+{
+  "_note": "SP, 16 Dec 2026: after the dataset v8 recode, MXITFJ4G (Hawke et al. 2025b, Canada; L&MIC and SSA flags both FALSE) no longer meets the L&MICs/SSA gate for the implementation stream (RQ 1c). SP decided to drop it from the count: 4.3 'Sixty-eight' -> 'Sixty-seven'; Table 4 RQ 1c row HIC/global 4 -> 3 and total 66 -> 65. Its 1c extraction stays in the dataset.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_impl_count_67_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "replace", "find": "Sixty-eight", "context": "Evidence base: Sixty-eight of the 321 included records contributed substantive implementation data", "with": "Sixty-seven"},
+    {"op": "replace_cell", "row": "RQ 1c. Implementation", "col": 4, "find": "4", "with": "3"},
+    {"op": "replace_cell", "row": "RQ 1c. Implementation", "col": 5, "find": "66", "with": "65"}
+  ]
+}
