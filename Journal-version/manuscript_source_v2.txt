@@ -33,7 +33,7 @@ Generative AI has increased both the promise and the uncertainty. Clinicians who
 
 Young people already use general-purpose generative AI tools for mental health support. Up to 1 in 5 adolescents and young adults in the United States reportedly used them for mental health advice {Olisaeloka 2026}. These tools can extend access, but the risks go beyond inaccurate content. Reported harms include psychological dependency and reduced contact with human support {Head 2025; Wu 2026~Impact of Chatbots; Vogt 2025}. Some people also start to use a general-purpose chatbot for emotional support during other tasks, without a plan to look for help {Moore 2026}. Reported harms of this use include delusional beliefs that become stronger during conversations and mental health crises that become worse. Researchers do not yet know how frequent these harms are, or whether chatbot use causes them {Moore 2026}.
 
-Most evidence on digital and AI-enabled mental health interventions comes from high-income settings, with little from LMICs and particularly from Africa {Ali 2025}. An early scoping review identified only 4 chatbots implemented in developing countries {Abd-Alrazaq 2019}. It is not clear how much evidence exists on generative AI interventions for young people in these settings.
+Most evidence on digital and AI-enabled mental health interventions comes from high-income settings, with little from LMICs {Ali 2025}. An early scoping review identified only 4 chatbots implemented in developing countries {Abd-Alrazaq 2019}. It is not clear how much evidence exists on generative AI interventions for young people in these settings.
 
 ## Objectives
 

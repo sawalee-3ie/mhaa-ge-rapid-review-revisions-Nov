@@ -153,7 +153,7 @@ MANUAL = {
     "humphreys 2025": "Medicines and Healthcare products Regulatory Agency. Digital mental health technology: user and public perspectives on identifying and reporting harms. GOV.UK. 2025. URL: https://www.gov.uk/government/publications/digital-mental-health-technology-user-and-public-perspectives-on-identifying-and-reporting-harms",
     "bui 2024": "[REFERENCE MISSING FROM THE REPORT'S LIST: Bui et al 2024 (Elomia trial, Table 3); the list has only the ClinicalTrials.gov record (University of Pennsylvania 2024). Add full details.]",
     "heinz 2025": "Heinz MV, Mackin DM, Trudeau BM, et al. Randomized trial of a generative AI chatbot for mental health treatment. NEJM AI 2025;2(4). [doi: 10.1056/AIoa2400802]",
-    "ali 2025":"[REFERENCE MISSING FROM THE REPORT'S LIST: Ali et al 2025, cited in report Section 1.1; add full details.]",
+    "ali 2025": "Ali M, Ali S, Abbas Q, Abbas Z, Lee SW. Artificial intelligence for mental health: a narrative review of applications, challenges, and future directions in digital health. Digit Health 2025;11:1-25. [doi: 10.1177/20552076251395548]",
 }
 # keys whose first author in the list differs from the citation surname
 ALIAS_PREFIX = {

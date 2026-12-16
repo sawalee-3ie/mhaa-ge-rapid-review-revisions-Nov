@@ -1,0 +1,11 @@
+{
+  "_note": "SP, 16 Dec 2026: adds the missing Ali et al. 2025 reference (cited in 1.1 twice and 5.2 since the October draft). Checked against the PDF (Report-revision/10.1177_20552076251395548.pdf): Ali M, Ali S, Abbas Q, Abbas Z, Lee SW. Digital Health 2025;11:1-25. It supports the workforce-shortage and coordinated-care statement (LMICs) and the concentration of evidence in HICs; it does not mention Africa. README open point 7.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_ref_ali2025_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "insert_paragraph",
+     "before": "Casu, Mirko, Sergio Triscari, Sebastiano Battiato",
+     "text": "Ali, Maisam, Shahid Ali, Qaiser Abbas, Zeeshan Abbas, and Seung Won Lee. 2025. ‘Artificial Intelligence for Mental Health: A Narrative Review of Applications, Challenges, and Future Directions in Digital Health’. Digital Health 11: 1–25. https://doi.org/10.1177/20552076251395548."}
+  ]
+}
