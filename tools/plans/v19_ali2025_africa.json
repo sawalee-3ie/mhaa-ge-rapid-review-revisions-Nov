@@ -1,0 +1,11 @@
+{
+  "_note": "SP, 16 Dec 2026: Ali et al. 2025 does not mention Africa, so the Africa point in 1.1 is now sourced to this review's own counts (3.2 table: other SSA 15, South Africa 6; categories do not overlap, 240 + 60 + 15 + 6 = 321). SP chose this option over deleting the phrase.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_ali2025_africa_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "replace",
+     "find": "with comparatively limited evidence from L&MICs and particularly from African settings (Ali et al. 2025).",
+     "with": "with comparatively limited evidence from L&MICs (Ali et al. 2025). In this review, only 21 of 321 included records came from sub-Saharan Africa, six of them from South Africa (Section 3.2)."}
+  ]
+}
