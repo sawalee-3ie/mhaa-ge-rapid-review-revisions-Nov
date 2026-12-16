@@ -1,0 +1,309 @@
+{
+ "_note": "SP, 16 Dec 2026: mark as resolved all reviewer threads that have a reply (addressed items). Left open: #60 (partly applied; screening details from SL) and SP's internal note.",
+ "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+ "output": "Report-revision/v19_resolve_threads_build.docx",
+ "author": "SP",
+ "initials": "SP",
+ "edits": [
+  {
+   "op": "resolve",
+   "thread": "It may be worth considering a structured"
+  },
+  {
+   "op": "resolve",
+   "thread": "I think we need to add more context of y"
+  },
+  {
+   "op": "resolve",
+   "thread": "Explain who is Girl Effect?"
+  },
+  {
+   "op": "resolve",
+   "thread": "I don't think this opening paragraph is "
+  },
+  {
+   "op": "resolve",
+   "thread": "sounds like we replicate errors from oth"
+  },
+  {
+   "op": "resolve",
+   "thread": "do we need to be specific whether this i"
+  },
+  {
+   "op": "resolve",
+   "thread": "Consider including where registered."
+  },
+  {
+   "op": "resolve",
+   "thread": "Sorry, I may have missed this, but I’m n"
+  },
+  {
+   "op": "resolve",
+   "thread": "Apologies if this is covered later, but "
+  },
+  {
+   "op": "resolve",
+   "thread": "I wonder whether the findings need to be"
+  },
+  {
+   "op": "resolve",
+   "thread": "how is this defined?"
+  },
+  {
+   "op": "resolve",
+   "thread": "Agree with Isabelle's comment"
+  },
+  {
+   "op": "resolve",
+   "thread": "Consider giving rationale for these meas"
+  },
+  {
+   "op": "resolve",
+   "thread": "I think “provisionally lock” the PHQ/GAD"
+  },
+  {
+   "op": "resolve",
+   "thread": "which components?"
+  },
+  {
+   "op": "resolve",
+   "thread": "I don’t think this conclusion currently "
+  },
+  {
+   "op": "resolve",
+   "thread": "maybe something like - Digital and AI-en"
+  },
+  {
+   "op": "resolve",
+   "thread": "I wonder whether this could be developed"
+  },
+  {
+   "op": "resolve",
+   "thread": "I’m not quite sure what is meant by a “l"
+  },
+  {
+   "op": "resolve",
+   "thread": "first time we mention this but haven't r"
+  },
+  {
+   "op": "resolve",
+   "thread": "maybe -  The evidence base is recent but"
+  },
+  {
+   "op": "resolve",
+   "thread": "was specifying studies for adolescents  "
+  },
+  {
+   "op": "resolve",
+   "thread": "There are several statements in the exec"
+  },
+  {
+   "op": "resolve",
+   "thread": "I'm not quite sure what this means - bei"
+  },
+  {
+   "op": "resolve",
+   "thread": "what is it?"
+  },
+  {
+   "op": "resolve",
+   "thread": "I'm assuming this means Tessa. Please se"
+  },
+  {
+   "op": "resolve",
+   "thread": "agree, for it to be wrong as rule based,"
+  },
+  {
+   "op": "resolve",
+   "thread": "explain code switching in this context"
+  },
+  {
+   "op": "resolve",
+   "thread": "Again, just a brief rationale for these "
+  },
+  {
+   "op": "resolve",
+   "thread": "please somebody explain this sentence to"
+  },
+  {
+   "op": "resolve",
+   "thread": "Given that the review did not undertake "
+  },
+  {
+   "op": "resolve",
+   "thread": "Maybe not include this here, but a ratio"
+  },
+  {
+   "op": "resolve",
+   "thread": "out of interest, why is this 'red' given"
+  },
+  {
+   "op": "resolve",
+   "thread": "wonder if exec summary should come befor"
+  },
+  {
+   "op": "resolve",
+   "thread": "We've not mentioned single session prior"
+  },
+  {
+   "op": "resolve",
+   "thread": "Agreed. Even though I am in the eating d"
+  },
+  {
+   "op": "resolve",
+   "thread": "I think we need to aslo expalin time pov"
+  },
+  {
+   "op": "resolve",
+   "thread": "Is this slightly pre-empting the finding"
+  },
+  {
+   "op": "resolve",
+   "thread": "“Existing reviews suggest that evidence "
+  },
+  {
+   "op": "resolve",
+   "thread": "I would structure 1a and 1b differently."
+  },
+  {
+   "op": "resolve",
+   "thread": "I actually think more detail would be he"
+  },
+  {
+   "op": "resolve",
+   "thread": "How was “mental health” operationalised "
+  },
+  {
+   "op": "resolve",
+   "thread": "I wonder whether this section would sit "
+  },
+  {
+   "op": "resolve",
+   "thread": "Could the effectiveness findings be more"
+  },
+  {
+   "op": "resolve",
+   "thread": "i'm curious if this is considered 'good'"
+  },
+  {
+   "op": "resolve",
+   "thread": "Consider including the specific number."
+  },
+  {
+   "op": "resolve",
+   "thread": "do i understand correctly that these att"
+  },
+  {
+   "op": "resolve",
+   "thread": "wondering if we need to place more empha"
+  },
+  {
+   "op": "resolve",
+   "thread": "I wonder whether a small number of brief"
+  },
+  {
+   "op": "resolve",
+   "thread": "what does this mean? specifically settin"
+  },
+  {
+   "op": "resolve",
+   "thread": "please explain :)"
+  },
+  {
+   "op": "resolve",
+   "thread": "please explain like i'm 5 :)"
+  },
+  {
+   "op": "resolve",
+   "thread": "focus on the design of the onboarding pr"
+  },
+  {
+   "op": "resolve",
+   "thread": "I would make this a big stronger if I'm "
+  },
+  {
+   "op": "resolve",
+   "thread": "does this study report on the mother lan"
+  },
+  {
+   "op": "resolve",
+   "thread": "What about the rule-based and hybrids?"
+  },
+  {
+   "op": "resolve",
+   "thread": "attrition over a multisession design. wo"
+  },
+  {
+   "op": "resolve",
+   "thread": "lets discuss what this means"
+  },
+  {
+   "op": "resolve",
+   "thread": "Not sure I agree with DASS-21 being clas"
+  },
+  {
+   "op": "resolve",
+   "thread": "benchmarks for safeguarding"
+  },
+  {
+   "op": "resolve",
+   "thread": "what does this refer to?"
+  },
+  {
+   "op": "resolve",
+   "thread": "This paper received a lot of press - it'"
+  },
+  {
+   "op": "resolve",
+   "thread": "Both terms are now defined in the text"
+  },
+  {
+   "op": "resolve",
+   "thread": "Not sure about what does this exactly me"
+  },
+  {
+   "op": "resolve",
+   "thread": "I appreciate a full study characteristic"
+  },
+  {
+   "op": "resolve",
+   "thread": "Earlier reviews of what specifically? I "
+  },
+  {
+   "op": "resolve",
+   "thread": "I would be cautious about locking in cog"
+  },
+  {
+   "op": "resolve",
+   "thread": "Does this mean one of the intervention a"
+  },
+  {
+   "op": "resolve",
+   "thread": "would be helpful here to make clearer ho"
+  },
+  {
+   "op": "resolve",
+   "thread": "The most active comparator is ideal. You"
+  },
+  {
+   "op": "resolve",
+   "thread": "We have had to deal with this - reported"
+  },
+  {
+   "op": "resolve",
+   "thread": "Definitely component testing"
+  },
+  {
+   "op": "resolve",
+   "thread": "I recommend broadening the safeguarding "
+  },
+  {
+   "op": "resolve",
+   "thread": "I'm sure you're doing this anyway, but c"
+  },
+  {
+   "op": "resolve",
+   "thread": "I'm sure you saw it but our RCT for this"
+  }
+ ]
+}
