@@ -1,0 +1,12 @@
+{
+  "_note": "SP, 16 Dec 2026: README open point 2. Language sentence added to the end of the 1.1 mobile-phone paragraph, checked against Statistics South Africa 2025, Cultural Dynamics in South Africa, Report No. 03-01-84 (Report-revision/03-01-84.pdf), Figure 2.1 and p. 5-6: percentage distribution of the population by language spoken in the household, Census 2022: isiZulu 24.4, isiXhosa 16.3, Afrikaans 10.6, English 8.7. Reference added after Statistics South Africa 2023. No URL given (not in the PDF).",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_statssa2025_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "insert", "anchor": "although data costs and device constraints remain relevant.", "position": "after",
+     "text": " Language is also a design question. In the 2022 Census, 24.4 percent of people spoke isiZulu most often at home, 16.3 percent isiXhosa, 10.6 percent Afrikaans and 8.7 percent English (Statistics South Africa 2025)."},
+    {"op": "insert_paragraph", "after": "Statistics South Africa. 2023. Gender Series Volume X",
+     "text": "Statistics South Africa. 2025. Cultural Dynamics in South Africa. Report No. 03-01-84. Pretoria: Statistics South Africa."}
+  ]
+}
