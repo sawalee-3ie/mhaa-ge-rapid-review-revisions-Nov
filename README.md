@@ -94,6 +94,7 @@ Made with `tools/docx_revise.py` and `tools/plans/v20_tracker81_on_SL_v19.json` 
 
 Section numbers below use the new numbering (4.1–4.7) unless an entry says otherwise.
 
+- **The review informs Girl Effect's evaluation (SP, 16 Dec):** findings from this review inform Girl Effect's evaluation and design of MHAA (trial design, attrition allowance, comparator, retention, measures, safety testing, choice of skill). The report states what the evidence implies and leaves the decision to Girl Effect. Do not hold items for Girl Effect to confirm evaluation choices, and do not name Girl Effect owners, internal plans or timelines that the review cannot source.
 - **PICoST:** "C" stays **Context**.
 - **Research questions (SP, 15 Dec, #59):** RQ 1a–1e keep the protocol structure (1a effectiveness and engagement, 1b intervention design). Do not restructure them.
 - **Review type:** "rapid evidence review" with a descriptive analysis; never "rapid scoping review".
@@ -139,7 +140,7 @@ The 27 open tracker items (15 Dec), with options and recommendations, are in
 
 ## Held items needing outside input
 
-- **Girl Effect:** home language of the Humphries et al. participants (#108); what the 'AI evaluation' covers, i.e. how MHAA's evaluation is described (#9); MHAA design and evaluation choices (#45, #96, #115, #116, #152, #157; the 35% attrition allowance and its definition are for the evaluation team); guardrail guideline owner (#140); the #164 framing (Suvarna).
+- **Girl Effect:** none. The review informs Girl Effect's evaluation, not the other way round (SP, 16 Dec; see Decisions). The evaluation and design items (#9, #45, #96, #115, #116, #134, #140, #144, #152 with #48, #157) are resolved by stating what the evidence implies; drafts for SP's approval are in `DECISIONS_pending.md`, Group 2. The #164 framing points are for Suvarna.
 - **Source checks:** Heinz et al. 2025 (#138), Rollwage et al. 2024 (#147).
 - **EPPI-Reviewer check:** screening decision for Zhang et al. 2025 (#166).
 - **Dataset or extraction work:** none left (#16, #26, #33, #81, #86, #88, #129, #155, #158 and #161 resolved 14–15 Dec).
