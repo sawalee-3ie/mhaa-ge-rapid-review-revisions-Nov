@@ -1,0 +1,16 @@
+{
+  "_note": "SP, 16 Dec 2026: #147 checked against the medRxiv preprint of Rollwage et al. 2024 (posted 5 Nov 2022, doi 10.1101/2022.11.03.22281887; same title and authors as the BMJ Innovations paper; Report-revision/Conversational_AI_facilitates_mental_health_assess.pdf). Observational pre-post study in 18 NHS IAPT services (4 providers, about 58,000 patients) with matched comparison services; outcome reliable recovery; recovery rates rose with the AI self-referral tool and fell in comparison services; the authors note possible confounding. Access was not measured, so 'improved access' is removed in 1.1 and 5.1.",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_tracker147_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "replace", "tracker": 147,
+     "find": "conversational AI used for triage and assessment in routine services has been associated with improved access and recovery rates (Rollwage et al. 2024)",
+     "with": "conversational AI used for referral and assessment in routine services has been associated with improved recovery rates (Rollwage et al. 2024)"},
+    {"op": "replace", "tracker": 147,
+     "find": "Earlier reviews reported benefits for emotional wellbeing and specific conditions while flagging unresolved problems of usability, engagement, and integration with health systems (Casu et al. 2024), largely positive patient perceptions of mental health chatbots (Abd-Alrazaq et al. 2021), and improved access and recovery rates where conversational AI supported assessment in routine services (Rollwage et al. 2024).",
+     "with": "A scoping review of AI chatbots for mental health reported benefits for emotional wellbeing and specific conditions (Casu et al. 2024). It also reported problems of usability, engagement and integration with health systems. A scoping review of patients' perceptions found largely positive views of mental health chatbots (Abd-Alrazaq et al. 2021). In an observational study of NHS therapy services, recovery rates improved after the services began to use a conversational AI tool for referral and assessment (Rollwage et al. 2024). These sources cover different intervention types and purposes, so they give context for our findings and are not one body of evidence."},
+    {"op": "reply", "tracker": 147, "thread": "Earlier reviews of what specifically?",
+     "text": "Section 5.1 now names the design and focus of each source: two scoping reviews and one observational service study. It says that they cover different intervention types and purposes. (#147)"}
+  ]
+}

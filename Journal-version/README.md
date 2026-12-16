@@ -2,7 +2,7 @@
 
 | File | What it is |
 |---|---|
-| `JMIR_rapid_review_manuscript_v2.3.docx` | **Current manuscript (16 Dec 2026).** Built from `manuscript_source_v2.txt` and `tools/v19_text_dump_16dec.md` (v19 as of 16 Dec). See 'Changes in v2' below. v2.3 adds #111, #138 and #150 to v2.2. v1 and v2.2 are kept unchanged. |
+| `JMIR_rapid_review_manuscript_v2.4.docx` | **Current manuscript (16 Dec 2026).** Built from `manuscript_source_v2.txt` and `tools/v19_text_dump_16dec.md` (v19 as of 16 Dec). See 'Changes in v2' below. v2.3 added #111, #138 and #150 to v2.2; v2.4 adds #147. v1, v2.2 and v2.3 are kept unchanged. |
 | `manuscript_source_v2.txt` | Text source for v2.2. `manuscript_source.txt` is the v1 source, kept unchanged. |
 | `tools/v19_text_dump_16dec.md` | v19 text (tracked changes accepted) as of 16 Dec. The reference list comes from this file. |
 | `tools/figure1_prisma_v2.py`, `figures/*_v2.png` | Figure 1 with 321 studies and 327 reports and a box for the report added during revision; Figures 2, 3 and 5 copied from the regenerated report figures (`tools/figures/*_v19_tracker166.png`). Figures 4 and 6 are unchanged. |
@@ -33,5 +33,6 @@ v1 was built from v19 as of 15 Dec, 06:13. v2 brings in the report changes made 
 - **Schleider et al. 2025:** pages 279-303 added (manual entry in `tools/build_manuscript.py`).
 - **Figure 2 note:** now says 43 unmapped records, as the map shows (v1 and the report note say 44).
 - **Abstract:** 451 words including labels.
-- **v2.3 (#111, #138, #150, checked against the PDFs):** RQ 1c adds the Xue et al. 2023 audit (36 health chatbots, 19 scripted and 15 AI; 16 responded appropriately; no results by type); Therabot is described as a waitlist-controlled RCT with 8 weeks of follow-up (Product section and Discussion); Woebot's discontinuation is reported without a cause; the Heinz et al. 2025 placeholder in `tools/build_manuscript.py` is replaced with the full reference. Rollwage et al. 2024 (#147) is still unchecked.
+- **v2.3 (#111, #138, #150, checked against the PDFs):** RQ 1c adds the Xue et al. 2023 audit (36 health chatbots, 19 scripted and 15 AI; 16 responded appropriately; no results by type); Therabot is described as a waitlist-controlled RCT with 8 weeks of follow-up (Product section and Discussion); Woebot's discontinuation is reported without a cause; the Heinz et al. 2025 placeholder in `tools/build_manuscript.py` is replaced with the full reference. 
+- **v2.4 (#147):** Comparison With Prior Work names each source's design; Rollwage et al. 2024 is described as an observational study in which recovery rates improved, and 'better access' is removed (the study did not measure access).
 - South Africa stays an example setting (SP decided on 16 Dec to keep it as a case setting in the report).
