@@ -1,0 +1,32 @@
+{
+  "_note": "SP, 16 Dec 2026: #111, #138 and #150 checked against the PDFs (Xue et al. 2023, JMIR 25:e47217; Heinz et al. 2025, NEJM AI 2(4)). #111: Xue audited 36 free health chatbots (19 scripted, 15 AI); 16 (44%) responded coherently and appropriately to suicidal messages; no results by chatbot type. #138: Heinz, 210 US adults, 4-week Therabot vs waitlist control, follow-up at 8 weeks; outcomes PHQ-9, GAD-Q-IV and the Weight Concerns Scale in adults at clinically high risk for feeding and eating disorders. #150: no included record gives a reason for Woebot's discontinuation (QVUCLQEA, HFDR6AUW only say it was no longer available from June or July 2025).",
+  "source": "Report-revision/GE-Rapid_review-Nov 2026 SL_tracked revisions v19.docx",
+  "output": "Report-revision/v19_tracker111_138_150_build.docx",
+  "author": "SP", "initials": "SP",
+  "edits": [
+    {"op": "insert_paragraph", "tracker": 111,
+     "after": "participants asked for one (Humphries et al., 2026).",
+     "text": "The crisis-detection figures above come from reviews of generative AI and LLM-based systems. Evidence for rule-based and hybrid systems was more limited and came from single products and app audits. A Woebot version for substance use flagged self-harm language with an automated detector (Prochaska et al., 2021). The detector had a reported sensitivity of 97 percent and specificity of 99 percent, from unpublished company data. An audit of 36 free health chatbots, 19 scripted and 15 AI-based, found that only 16 responded coherently and appropriately to suicidal messages (Xue et al., 2023). The audit did not report results by type of chatbot."},
+
+    {"op": "replace", "tracker": 138,
+     "find": "Therabot marks the generative turn under controlled trial conditions, with an RCT reporting substantial reductions in symptoms of depression, anxiety, and eating disorders (Heinz et al., 2025).",
+     "with": "Therabot, a generative chatbot, reduced symptoms of depression and anxiety more than a waitlist control in an RCT with 210 adults in the United States (Heinz et al., 2025). It also reduced weight concerns in adults at high risk of eating disorders, at 4 and 8 weeks. With a no-intervention control and 8 weeks of follow-up, the trial does not show how Therabot compares with active treatment or over a longer period."},
+    {"op": "insert_paragraph", "tracker": 138,
+     "before": "Heston, Thomas F. 2023.",
+     "text": "Heinz, Michael V., Daniel M. Mackin, Brianna M. Trudeau, et al. 2025. ‘Randomized Trial of a Generative AI Chatbot for Mental Health Treatment’. NEJM AI 2 (4). https://doi.org/10.1056/AIoa2400802."},
+
+    {"op": "replace", "tracker": 150,
+     "find": "was still discontinued as a consumer product in 2025;",
+     "with": "was still discontinued as a consumer product in 2025, for reasons that the included records do not give;"},
+    {"op": "replace", "tracker": 150,
+     "find": "Therabot is generative and reported substantial symptom reductions under trial conditions.",
+     "with": "Therabot is generative and reduced symptoms more than a waitlist control over 8 weeks, but it was not compared with active treatment (Section 4.7)."},
+
+    {"op": "reply", "tracker": 111, "thread": "What about the rule-based and hybrids?",
+     "text": "Section 4.3 now says that these figures come from reviews of generative AI and LLM-based systems. A new paragraph gives the more limited evidence for rule-based and hybrid systems. (#111)"},
+    {"op": "reply", "tracker": 138, "thread": "This paper received a lot of press",
+     "text": "Section 4.7 now describes Therabot as a waitlist-controlled trial with 8 weeks of follow-up, with weight concerns as the eating outcome. The reference is added. (#138)"},
+    {"op": "reply", "tracker": 150, "thread": "Completely appreciate that you are summarising",
+     "text": "Section 5.1 now says that the included records give no reason for Woebot's discontinuation, and that Therabot was compared only with a waitlist control. (#150)"}
+  ]
+}

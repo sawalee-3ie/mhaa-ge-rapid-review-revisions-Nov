@@ -4,8 +4,8 @@ This file lists the tracker items that are still open, grouped by who has to act
 Tracker numbers are as in `Report-revision/RR_tracked_revision_log_Nov-24-2026.csv`.
 The full reviewer comments and draft responses are in the Responses doc (Part A).
 
-**6 items are open:** 3 Held (#111, #138, #147) and 3 Applied - partly (#60, #150,
-#164). To act on an item, reply with the item number and your choice. Each change is made
+**3 items are open:** 1 Held (#147) and 2 Applied - partly (#60, #164). #111, #138
+and #150 were checked against the PDFs and applied on 16 Dec. To act on an item, reply with the item number and your choice. Each change is made
 as before: tracked in v19 (author SP), a reply in the thread, and the final response in
 both trackers.
 
@@ -13,7 +13,7 @@ both trackers.
 |---|---|---|
 | 1. You decide | #164 | SP |
 | 2. Implications for Girl Effect's evaluation and design | Done 16 Dec | (none) |
-| 3. Source PDFs needed | #111, #138, #150, #147 | SP or SL (PDF access) |
+| 3. Source PDFs needed | #147 (#111, #138, #150 done 16 Dec) | SP |
 | 4. SL or EPPI-Reviewer | #60 | SL |
 
 **Closed from this file:** on 15 Dec, #52, #68, #93, #99, #108, #132, #139, #145 (including
@@ -65,9 +65,9 @@ Put the PDFs in `Dataset/Archive/` (gitignored). I will check each one and apply
 
 | # | Check | PDF |
 |---|---|---|
-| #111 | Architecture of the chatbots in Xue et al. 2023 (scoping review, EPPI 130138730); confirm the bracketed examples. | Xue 2023 |
-| #138, #150 | Heinz et al. 2025 (Therabot RCT): comparator, follow-up length, outcome wording ("disordered eating", not "eating disorders"); add to the reference list. Also confirm that no included record gives a reason for Woebot's discontinuation. | Heinz 2025 (not an included record) |
-| #147 | Rollwage et al. 2024: confirm it is an observational service study and that it reports improved access as well as recovery rates. | Rollwage 2024 (not included) |
+| #111 | Done 16 Dec. | Xue 2023 |
+| #138, #150 | Done 16 Dec. | Heinz 2025 |
+| #147 | Rollwage et al. 2024: confirm it is an observational service study and that it reports improved access as well as recovery rates. The PDF added on 16 Dec is a different paper, Rollwage et al. 2023, *JMIR AI* 2: e44358. That paper is observational and reports shorter waits, fewer drop-outs and better recovery rates, but not improved access. Options: (A) add the 2024 *BMJ Innovations* PDF; (B) cite the 2023 paper and change the wording in 1.1 and 5.1 to what it reports. | Rollwage 2024 (not included) |
 
 ---
 
