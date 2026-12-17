@@ -4,5 +4,8 @@
 # Word/Excel temporary lock files
 ~$*
 
+# Journal manuscript work: keep local, never commit or push to the shared repo (SP, 17 Dec 2026)
+Journal-version/
+
 # Python cache (tools/)
 __pycache__/
