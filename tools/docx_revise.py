@@ -751,7 +751,13 @@ class Reviser:
 
     def find_thread(self, e):
         info = self.thread_index()
-        if "thread" in e:
+        if "thread_id" in e:
+            # Word comment id in THIS source file (ids change when Word saves; read them fresh)
+            if str(e["thread_id"]) not in info:
+                raise EditError(f"comment id {e['thread_id']} not in the source.")
+            roots = {info[str(e["thread_id"])]["root"]}
+            label = f"comment id {e['thread_id']}"
+        elif "thread" in e:
             n = norm(e["thread"]).lower()
             roots = {v["root"] for v in info.values() if n in norm(v["text"]).lower()
                      and (not e.get("thread_author") or v["author"] == e["thread_author"])}
